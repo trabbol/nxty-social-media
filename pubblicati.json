@@ -544,6 +544,11 @@
    "eseguita": "2026-11-28T16:31:23Z",
    "id": 126,
    "slot": "post"
+  },
+  "2026-11-28-stagioni": {
+   "eseguita": "2026-11-28T19:31:28Z",
+   "id": 126,
+   "slot": "storia"
   }
  },
  "72": {
@@ -1047,6 +1052,9 @@
   "media_id": "18189376297420434",
   "permalink": "https://www.instagram.com/p/DgSsOO4ET9c/",
   "pubblicato": "2026-11-28T16:32:07+0000",
-  "pubblicato_da": "GitHub Actions"
+  "pubblicato_da": "GitHub Actions",
+  "storie": {
+   "0": "18121826381005063"
+  }
  }
 }

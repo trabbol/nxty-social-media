@@ -1,21 +1,30 @@
 {
- "ultimo_giro": "2026-11-28T16:31:23Z",
+ "ultimo_giro": "2026-11-28T19:31:28Z",
  "evento": "push",
- "slot": "post",
+ "slot": "storia",
  "dry_run": false,
  "token_ok": true,
  "account": {
   "username": "nxty_app",
   "followers_count": 54,
-  "media_count": 118
+  "media_count": 120
  },
  "azioni": [
-  "126: pubblicato https://www.instagram.com/p/DgSsOO4ET9c/"
+  "126: storia pubblicata (18121826381005063)"
  ],
  "errori": [],
  "allineato": true,
- "richiesta": "2026-11-28-caro126",
+ "richiesta": "2026-11-28-stagioni",
  "media": [
+  {
+   "id": "18189376297420434",
+   "timestamp": "2026-11-28T16:32:07+0000",
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "like_count": 4,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DgSsOO4ET9c/"
+  },
   {
    "id": "18146449969721700",
    "timestamp": "2026-11-27T16:31:39+0000",
@@ -1052,5 +1061,5 @@
    "permalink": "https://www.instagram.com/reel/DbfgdEysJYa/"
   }
  ],
- "media_letti": "2026-11-28T16:31:23Z"
+ "media_letti": "2026-11-28T19:31:28Z"
 }
