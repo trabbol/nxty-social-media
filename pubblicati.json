@@ -539,6 +539,11 @@
    "eseguita": "2026-11-27T19:31:36Z",
    "id": 125,
    "slot": "storia"
+  },
+  "2026-11-28-caro126": {
+   "eseguita": "2026-11-28T16:31:23Z",
+   "id": 126,
+   "slot": "post"
   }
  },
  "72": {
@@ -1037,5 +1042,11 @@
   "storie": {
    "0": "18109376684636654"
   }
+ },
+ "126": {
+  "media_id": "18189376297420434",
+  "permalink": "https://www.instagram.com/p/DgSsOO4ET9c/",
+  "pubblicato": "2026-11-28T16:32:07+0000",
+  "pubblicato_da": "GitHub Actions"
  }
 }
