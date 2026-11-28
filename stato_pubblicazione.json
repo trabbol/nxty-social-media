@@ -1,7 +1,7 @@
 {
- "ultimo_giro": "2026-11-28T19:31:28Z",
- "evento": "push",
- "slot": "storia",
+ "ultimo_giro": "2026-11-28T22:12:46Z",
+ "evento": "schedule",
+ "slot": "post",
  "dry_run": false,
  "token_ok": true,
  "account": {
@@ -10,18 +10,17 @@
   "media_count": 120
  },
  "azioni": [
-  "126: storia pubblicata (18121826381005063)"
+  "giro fuori finestra (22:12Z): non pubblico niente"
  ],
  "errori": [],
  "allineato": true,
- "richiesta": "2026-11-28-stagioni",
  "media": [
   {
    "id": "18189376297420434",
    "timestamp": "2026-11-28T16:32:07+0000",
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
-   "like_count": 4,
+   "like_count": 6,
    "comments_count": 0,
    "permalink": "https://www.instagram.com/p/DgSsOO4ET9c/"
   },
@@ -1061,5 +1060,5 @@
    "permalink": "https://www.instagram.com/reel/DbfgdEysJYa/"
   }
  ],
- "media_letti": "2026-11-28T19:31:28Z"
+ "media_letti": "2026-11-28T22:12:46Z"
 }
