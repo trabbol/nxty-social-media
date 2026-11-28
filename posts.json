@@ -3625,7 +3625,10 @@
      "ora": "20:30",
      "nome": "stagioni",
      "file": "stories/daily/1128_2030_stagioni.jpg",
-     "nota": "amplifica scura con la copertina del carosello, «Altre sei frasi. Quale ti esce più spesso?» e «Rispondi a questa storia», niente adesivi (batch_1128.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+     "nota": "amplifica scura con la copertina del carosello, «Altre sei frasi. Quale ti esce più spesso?» e «Rispondi a questa storia», niente adesivi (batch_1128.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z",
+     "story_id": "18121826381005063",
+     "pubblicata": "2026-11-28T19:31:28Z",
+     "pubblicata_da": "GitHub Actions (richiesta.json 2026-11-28-stagioni)"
     }
    ],
    "preparato": "2026-11-26 (due giorni di scorta, campagna «Per chi verrà»)",
