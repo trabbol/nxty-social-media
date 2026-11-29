@@ -3698,6 +3698,40 @@
     }
    ],
    "preparato": "2026-11-28 (due giorni di scorta, campagna «Per chi verrà»)"
+  },
+  {
+   "id": 129,
+   "data": "2026-12-01",
+   "giorno": "Martedì",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 6,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (il mestiere visto sparire, l'animale di casa, il sabato sera a diciott'anni, la cosa che hanno in casa da più tempo, il posto dove tornare, come hanno saputo che stavi per arrivare), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto; l'ultima parla di te; sottotitolo «Altre sei domande. L'ultima parla di te.»; testi anche nel documento della campagna, rev 76",
+   "slide": [
+    "posts/daily/caro_1201_129_s1.jpg",
+    "posts/daily/caro_1201_129_s2.jpg",
+    "posts/daily/caro_1201_129_s3.jpg",
+    "posts/daily/caro_1201_129_s4.jpg",
+    "posts/daily/caro_1201_129_s5.jpg",
+    "posts/daily/caro_1201_129_s6.jpg",
+    "posts/daily/caro_1201_129_s7.jpg",
+    "posts/daily/caro_1201_129_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 6 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1201.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. L'ultima parla di te.\n\nQuale mestiere hanno visto sparire. Che nome aveva il loro animale. A che ora dovevano rientrare il sabato sera, a diciott'anni. E l'ultima: «Come hai saputo che stavo per arrivare?». Poi, piano: chi te l'ha detto?\n\nFanne una al prossimo pranzo, con il telefono sul tavolo, se sono d'accordo. È la prima storia che parla di te, e te la possono raccontare solo loro; la loro voce resta, per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. The last one is about you.\n\nWhich trade they watched disappear. What their pet was called. What time they had to be home on a Saturday night, at eighteen. And the last one: \"How did you find out I was on the way?\". Then, gently: who told you?\n\nAsk one at your next family lunch, with your phone on the table, if they're happy with it. It's the first story about you, and only they can tell it; their voice stays, for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento01",
+     "file": "stories/daily/1201_2030_avvento01.jpg",
+     "nota": "primo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «1 DICEMBRE», «Qual è il primo Natale che ti ricordi?», «Da fare a tavola, stasera.», i 24 pallini del calendario e «Rispondi a questa storia», niente adesivi (batch_1201.py, scritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-11-29 (due giorni di scorta, campagna «Per chi verrà»)"
   }
  ]
 }
