@@ -1,7 +1,7 @@
 {
- "ultimo_giro": "2026-11-28T23:49:44Z",
- "evento": "schedule",
- "slot": "storia",
+ "ultimo_giro": "2026-11-29T16:31:43Z",
+ "evento": "push",
+ "slot": "post",
  "dry_run": false,
  "token_ok": true,
  "account": {
@@ -10,10 +10,11 @@
   "media_count": 120
  },
  "azioni": [
-  "giro fuori finestra (23:49Z): non pubblico niente"
+  "127: pubblicato https://www.instagram.com/p/DgVRDn7Em2e/"
  ],
  "errori": [],
  "allineato": true,
+ "richiesta": "2026-11-29-caro127",
  "media": [
   {
    "id": "18189376297420434",
@@ -1060,5 +1061,5 @@
    "permalink": "https://www.instagram.com/reel/DbfgdEysJYa/"
   }
  ],
- "media_letti": "2026-11-28T23:49:44Z"
+ "media_letti": "2026-11-29T16:31:43Z"
 }
