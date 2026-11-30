@@ -3737,6 +3737,33 @@
     }
    ],
    "preparato": "2026-11-29 (due giorni di scorta, campagna «Per chi verrà»)"
+  },
+  {
+   "id": 130,
+   "data": "2026-12-02",
+   "giorno": "Mercoledì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 20,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: le hai lasciato i pantaloni nuovi, sono lunghi come sempre e te li accorcia lei; si sente la macchina da cucire, punto dopo punto; si misura con le scarpe, mai a piedi nudi; un dito sopra il tacco, non di più; le tue misure le ha ancora tutte: ti passa come si misura l'orlo dei pantaloni; chiusura «ti conosco a memoria»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1202_130.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1202.py): tema della serie + la macchina da cucire (il pedale premuto, il motore che prende i giri, la fermatura iniziale avanti e indietro, la cucitura a sedici punti al secondo, la leva del piedino e la stoffa girata, la seconda cucitura, la fermatura finale, il filo strappato a mano), pad abbassato",
+   "caption": "Anche tua nonna ti accorcia ancora i pantaloni?\n\nLa nonna ti manda un vocale: le hai lasciato i pantaloni nuovi. Sono lunghi, come sempre, e te li accorcia lei. Poi più di sette minuti di macchina da cucire. «Si misura con le scarpe. Mai a piedi nudi. Un dito sopra il tacco. Non di più. Le tue misure le ho ancora tutte.»\n\nVenti minuti e tredici secondi per dire «ti conosco a memoria».\n\nI pantaloni prima o poi si consumano. La sua voce che ti insegna come si misura un orlo, quella, tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma still take up your trousers?\n\nGrandma sends you a voice note: you left her your new trousers. They're too long, as always, and she'll take them up for you. Then over seven minutes of sewing machine. \"You measure with your shoes on. Never barefoot. One finger above the heel. No more. I still have all your measurements.\"\n\nTwenty minutes and thirteen seconds to say \"I know you by heart\".\n\nTrousers wear out sooner or later. Her voice teaching you how to measure a hem is the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #cucito",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento02",
+     "file": "stories/daily/1202_2030_avvento02.jpg",
+     "nota": "secondo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «2 DICEMBRE», «Chi era il più bravo a fare i regali?», «Da fare a tavola, stasera.», i 24 pallini del calendario (il primo oro tenue, il secondo pieno) e «Rispondi a questa storia», niente adesivi (batch_1202.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-11-30 (due giorni di scorta, campagna «Per chi verrà»)"
   }
  ]
 }
