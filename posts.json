@@ -3764,6 +3764,33 @@
     }
    ],
    "preparato": "2026-11-30 (due giorni di scorta, campagna «Per chi verrà»)"
+  },
+  {
+   "id": 131,
+   "data": "2026-12-03",
+   "giorno": "Giovedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": 12,
+   "tema": "direttiva 43 - campagna «Per chi verrà» (giovedì; a dicembre ci si avvicina al Natale, senza presepe): Silvia, 36 anni, registra per la figlia Alice, 5 anni, che oggi ha fatto la sua prima recita, era la renna in fondo a destra (ha cantato a canzone finita, e lei ha filmato tutto storto); trentaquattro anni dopo Alice, 39 anni, le risponde che oggi sua figlia ha fatto la sua prima recita e le ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 78 dell'1/12); riga «Una storia immaginata»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1203_131.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1203.py: pad in Re che passa a Sol, i tic del contatore per i 34 anni, tutti tenuti (distanza minima 15,4 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie: i sonagli della renna, tre scosse di campanellini sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2060.\n\nSilvia ha 36 anni e oggi sua figlia Alice, 5 anni, ha fatto la sua prima recita. Era la renna in fondo a destra. Ha cantato a canzone finita. Lei le registra un messaggio, e confessa: ha filmato tutto storto.\n\nTrentaquattro anni dopo Alice le risponde: oggi sua figlia ha fatto la sua prima recita, era la renna in fondo a destra, e adesso è lei a filmare tutto storto.\n\nCerte cose si tramandano solo a voce. NXTY è fatta per tenerla, per chi verrà.\n\nUna storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2060.\n\nSilvia is 36, and today her daughter Alice, who is 5, was in her first school play. She was the reindeer at the back on the right. She kept singing after the song had ended. Silvia records a message for her, and confesses: she filmed the whole thing crooked.\n\nThirty-four years later Alice answers her: today her daughter was in her first school play, she was the reindeer at the back on the right, and now she is the one filming it all crooked.\n\nSome things are only passed down by voice. NXTY is made to keep it, for those who will come.\n\nAn imagined story.\n\n#NXTY #NextToYou #PersoneCare #mamma #recitadinatale",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento03",
+     "file": "stories/daily/1203_2030_avvento03.jpg",
+     "nota": "terzo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «3 DICEMBRE», «A che gioco si giocava dopo cena?», «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi due oro tenue, il terzo pieno) e «Rispondi a questa storia», niente adesivi (batch_1203.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-01 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 78; PC non collegato alla regia: caricamento in attesa)"
   }
  ]
 }
