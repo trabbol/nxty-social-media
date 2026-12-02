@@ -3791,6 +3791,33 @@
     }
    ],
    "preparato": "2026-12-01 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 78; PC non collegato alla regia: caricamento in attesa)"
+  },
+  {
+   "id": 132,
+   "data": "2026-12-04",
+   "giorno": "Venerdì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": 13,
+   "tema": "direttiva 43 - campagna «Per chi verrà» (dal 4/12 anche il venerdì; a dicembre ci si avvicina al Natale, senza presepe): Daniele, 39 anni, registra per il figlio Elia, 5 anni, che oggi, 4 dicembre, ha aperto tutte le finestrelle del calendario dell'Avvento, tutte e ventiquattro (ha detto che era stato il gatto, e lui ne ha preso un altro di nascosto); trentotto anni dopo Elia, 43 anni, gli risponde che oggi sua figlia ha aperto tutte le finestrelle e gli ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 79 del 2/12); riga «Una storia immaginata»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1204_132.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1204.py: pad in Re che passa a Sol, i tic del contatore per i 38 anni, diradati a non meno di 14 ms (36 su 38, distanza minima 14,1 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie: la stagnola dei cioccolatini, tre scartate sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2064.\n\nDaniele ha 39 anni e oggi, 4 dicembre, suo figlio Elia, 5 anni, ha aperto tutte le finestrelle del calendario dell'Avvento. Tutte e ventiquattro. Ha detto che era stato il gatto. Lui gli registra un messaggio, e confessa: ne ha preso un altro, di nascosto.\n\nTrentotto anni dopo Elia gli risponde: oggi sua figlia ha aperto tutte le finestrelle, ha detto che era stato il gatto, e adesso è lui a prenderne un altro di nascosto.\n\nCerte cose si tramandano solo a voce. NXTY è fatta per tenerla, per chi verrà.\n\nUna storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2064.\n\nDaniele is 39, and today, December 4th, his son Elia, who is 5, opened every little window of the Advent calendar. All twenty-four. He said the cat did it. Daniele records a message for him, and confesses: he secretly bought another one.\n\nThirty-eight years later Elia answers him: today his daughter opened every little window, she said the cat did it, and now he is the one secretly buying another one.\n\nSome things are only passed down by voice. NXTY is made to keep it, for those who will come.\n\nAn imagined story.\n\n#NXTY #NextToYou #PersoneCare #papà #calendariodellavvento",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento04",
+     "file": "stories/daily/1204_2030_avvento04.jpg",
+     "nota": "quarto cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «4 DICEMBRE», «Cosa c'era sotto l'albero quando avevi otto anni?» (primo cartello con gli apostrofi, tre righe con «avevi otto anni?» legato), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi tre oro tenue, il quarto pieno) e «Rispondi a questa storia», niente adesivi (batch_1204.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-02 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 79; PC collegato alla regia)"
   }
  ]
 }
