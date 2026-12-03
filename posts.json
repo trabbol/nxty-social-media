@@ -3818,6 +3818,40 @@
     }
    ],
    "preparato": "2026-12-02 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 79; PC collegato alla regia)"
+  },
+  {
+   "id": 133,
+   "data": "2026-12-05",
+   "giorno": "Sabato",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 7,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (come ci si scaldava d'inverno, con chi si divideva la camera, il primo film al cinema, la prima macchina, la parola in dialetto, cosa hai insegnato tu a loro), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto; l'ultima parla di chi la fa, al contrario; sottotitolo «Altre sei domande. Per le sere d'inverno.»; primo sabato delle domande ai nonni (da dicembre i sabati sono alterni con giuravi); testi anche nel documento della campagna, rev 80",
+   "slide": [
+    "posts/daily/caro_1205_133_s1.jpg",
+    "posts/daily/caro_1205_133_s2.jpg",
+    "posts/daily/caro_1205_133_s3.jpg",
+    "posts/daily/caro_1205_133_s4.jpg",
+    "posts/daily/caro_1205_133_s5.jpg",
+    "posts/daily/caro_1205_133_s6.jpg",
+    "posts/daily/caro_1205_133_s7.jpg",
+    "posts/daily/caro_1205_133_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 7 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1205.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. Per le sere d'inverno.\n\nCome si scaldavano, d'inverno, e chi accendeva il fuoco. Con chi dividevano la camera, e chi russava. Il primo film al cinema, e chi li aveva portati. La prima macchina. La parola in dialetto che dicono più spesso. E l'ultima, al contrario: «Che cosa ti ho insegnato io?». Poi, piano: ti è servito?\n\nFanne una stasera, con il telefono sul tavolo, se sono d'accordo. Sono storie che sanno solo loro; la loro voce resta, per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. For winter evenings.\n\nHow they kept warm in winter, and who lit the fire. Who they shared a bedroom with, and who snored. Their first film at the cinema, and who took them. Their first car. The dialect word they use most. And the last one, the other way round: \"What did I teach you?\". Then, gently: was it useful?\n\nAsk one tonight, with your phone on the table, if they're happy with it. These are stories only they know; their voice stays, for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento05",
+     "file": "stories/daily/1205_2030_avvento05.jpg",
+     "nota": "quinto cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «5 DICEMBRE», «Come si chiamava il tuo primo amico?» (due righe da 720 e 652 px, con «tuo primo amico?» legato), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi quattro oro tenue, il quinto pieno) e «Rispondi a questa storia», niente adesivi (batch_1205.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-03 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 80; PC collegato alla regia)"
   }
  ]
 }
