@@ -3852,6 +3852,25 @@
     }
    ],
    "preparato": "2026-12-03 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 80; PC collegato alla regia)"
+  },
+  {
+   "id": 900,
+   "data": "2026-12-03",
+   "giorno": "Giovedì",
+   "ora": "subito (ordine diretto)",
+   "tipo": "storia",
+   "tema": "avviso di servizio: i servizi di NXTY sono in manutenzione per alcuni aggiornamenti fino a lunedì 7 dicembre; una storia sola, che dura 24 ore, niente post nel feed",
+   "pubblica_auto": true,
+   "solo_su_richiesta": true,
+   "ordine": "Alessandro in chat il 3/12 verso le 15:20Z: «per via di aggiornamenti i servizi saranno in manutenzione fino al 7 dicembre», poi «devo avvisare gli utenti ma poco non roba persistente»; via libera con «fatto» dopo il rinnovo del token (giro di prova delle 17:59:32Z, token_ok vero)",
+   "storie": [
+    {
+     "ora": "subito",
+     "nome": "avviso_manutenzione",
+     "file": "stories/daily/1203_avviso_manutenzione.jpg",
+     "nota": "fondo notte, occhiello oro «Avviso», «Stiamo aggiornando NXTY.», «Fino a lunedì 7 dicembre i servizi sono in manutenzione.», «Grazie della pazienza. Ci risentiamo presto.» in oro e logo; niente adesivi, niente domanda (batch_1203_avviso.py, scritto e controllato prima del lancio)"
+    }
+   ]
   }
  ]
 }
