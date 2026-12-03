@@ -1,5 +1,5 @@
 {
- "ultimo_giro": "2026-12-03T17:47:35Z",
+ "ultimo_giro": "2026-12-03T17:52:56Z",
  "evento": "push",
  "slot": "post",
  "dry_run": true,
@@ -9,7 +9,7 @@
   "richiesta 2026-11-29-abbraccio scaduta (2026-11-29T22:00:00Z), la ignoro"
  ],
  "errori": [
-  "token non valido o scaduto: Error validating access token: Session has expired on Thursday, 03-Dec-26 09:00:00 PST. The current time is Thursday, 03-Dec-26 09:47:36 PST. (code 190, subcode 463)"
+  "token non valido o scaduto: Error validating access token: Session has expired on Thursday, 03-Dec-26 09:00:00 PST. The current time is Thursday, 03-Dec-26 09:52:56 PST. (code 190, subcode 463)"
  ],
  "allineato": true
 }
