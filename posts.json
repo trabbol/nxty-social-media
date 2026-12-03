@@ -3868,9 +3868,13 @@
      "ora": "subito",
      "nome": "avviso_manutenzione",
      "file": "stories/daily/1203_avviso_manutenzione.jpg",
-     "nota": "fondo notte, occhiello oro «Avviso», «Stiamo aggiornando NXTY.», «Fino a lunedì 7 dicembre i servizi sono in manutenzione.», «Grazie della pazienza. Ci risentiamo presto.» in oro e logo; niente adesivi, niente domanda (batch_1203_avviso.py, scritto e controllato prima del lancio)"
+     "nota": "fondo notte, occhiello oro «Avviso», «Stiamo aggiornando NXTY.», «Fino a lunedì 7 dicembre i servizi sono in manutenzione.», «Grazie della pazienza. Ci risentiamo presto.» in oro e logo; niente adesivi, niente domanda (batch_1203_avviso.py, scritto e controllato prima del lancio)",
+     "story_id": "18128308300924990",
+     "pubblicata": "2026-12-03T18:05:04Z",
+     "pubblicata_da": "GitHub Actions (richiesta.json)"
     }
-   ]
+   ],
+   "stato": "pubblicata"
   }
  ]
 }
