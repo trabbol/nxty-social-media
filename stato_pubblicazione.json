@@ -1,8 +1,8 @@
 {
- "ultimo_giro": "2026-12-03T17:59:32Z",
+ "ultimo_giro": "2026-12-03T18:05:04Z",
  "evento": "push",
- "slot": "post",
- "dry_run": true,
+ "slot": "storia",
+ "dry_run": false,
  "token_ok": true,
  "account": {
   "username": "nxty_app",
@@ -10,11 +10,11 @@
   "media_count": 122
  },
  "azioni": [
-  "richiesta 2026-11-29-abbraccio scaduta (2026-11-29T22:00:00Z), la ignoro",
-  "131: PROVA, pubblicherei il reel (1 file) con la didascalia dell'entry"
+  "900: storia pubblicata (18128308300924990)"
  ],
  "errori": [],
  "allineato": true,
+ "richiesta": "2026-12-03-avviso",
  "media": [
   {
    "id": "18112272464194627",
@@ -1070,5 +1070,5 @@
    "permalink": "https://www.instagram.com/reel/DbfgdEysJYa/"
   }
  ],
- "media_letti": "2026-12-03T17:59:32Z"
+ "media_letti": "2026-12-03T18:05:04Z"
 }

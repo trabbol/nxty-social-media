@@ -554,6 +554,11 @@
    "eseguita": "2026-11-29T16:31:43Z",
    "id": 127,
    "slot": "post"
+  },
+  "2026-12-03-avviso": {
+   "eseguita": "2026-12-03T18:05:04Z",
+   "id": 900,
+   "slot": "storia"
   }
  },
  "72": {
@@ -1067,5 +1072,10 @@
   "permalink": "https://www.instagram.com/p/DgVRDn7Em2e/",
   "pubblicato": "2026-11-29T16:32:35+0000",
   "pubblicato_da": "GitHub Actions"
+ },
+ "900": {
+  "storie": {
+   "0": "18128308300924990"
+  }
  }
 }
