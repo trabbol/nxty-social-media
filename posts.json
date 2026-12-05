@@ -3909,6 +3909,33 @@
     }
    ],
    "preparato": "2026-12-04 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 81; PC non collegato alla regia: pacchetto in attesa up1204)"
+  },
+  {
+   "id": 135,
+   "data": "2026-12-07",
+   "giorno": "Lunedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 21,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: ha tirato fuori la tombola, quella con i numeri di legno; si sente il sacchetto scosso e i numeri pescati; si scuote bene e si pesca senza guardare; ogni numero si chiama due volte; a Natale i numeri li chiami tu: ti passa il compito di chiamare i numeri della tombola; chiusura «adesso la voce sei tu»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1207_135.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1207.py): tema della serie + il sacchetto della tombola (la tela presa in mano, la scossa a colpi di polso con i grappoli di clic dei numeri di legno, la mano che cerca, il numero posato sul tavolo, la seconda scossa, il secondo numero), pad abbassato",
+   "caption": "Anche tua nonna tira fuori la tombola, a dicembre?\n\nLa nonna ti manda un vocale: ha tirato fuori la tombola, quella con i numeri di legno. Poi più di sette minuti di sacchetto scosso e di numeri pescati. «Si scuote bene. Si pesca senza guardare. Ogni numero si chiama due volte. A Natale, i numeri li chiami tu.»\n\nVentun minuti e ventisei secondi per dire «adesso la voce sei tu».\n\nLe cartelle della tombola prima o poi si perdono. La sua voce che ti passa i numeri da chiamare, quella, tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma bring out the tombola in December?\n\nGrandma sends you a voice note: she's brought out the tombola, the one with the wooden numbers. Then over seven minutes of the bag being shaken and numbers being drawn. \"Shake it well. Draw without looking. Every number gets called twice. At Christmas, you call the numbers.\"\n\nTwenty-one minutes and twenty-six seconds to say \"now you're the voice\".\n\nTombola cards get lost sooner or later. Her voice handing you the numbers to call is the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #tombola",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento07",
+     "file": "stories/daily/1207_2030_avvento07.jpg",
+     "nota": "settimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «7 DICEMBRE», «Dove andavate a vedere le luci di Natale?» (tre righe da 570, 506 e 393 px, con «a vedere» e «di Natale?» legati), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi sei oro tenue, il settimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1207.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-05 (due giorni di scorta, campagna «Per chi verrà»; PC non collegato alla regia: pacchetto in attesa up1205; se il token torna, per la regola degli arretrati il 7/12 esce prima il 128 con questo cartello e il 135 slitta)"
   }
  ]
 }
