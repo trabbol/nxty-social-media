@@ -3875,6 +3875,40 @@
     }
    ],
    "stato": "pubblicata"
+  },
+  {
+   "id": 134,
+   "data": "2026-12-06",
+   "giorno": "Domenica",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "L'eredità che non si divide",
+   "episodio": 5,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: sei cose che i figli prendono intere dalla madre, al presente e con i genitori vivi, niente notaio (ep. 5, sottotitolo «Altre sei. Toccate a tutti, senza tirare a sorte.»; testi scritti prima nel documento della campagna, rev 81, e controllati con tmp/controllo_cose_134.py: il braccio teso a ogni frenata, la sedia più vicina ai fornelli, la luce spenta in ogni stanza vuota, il passo svelto anche senza fretta, la colazione pronta dalla sera prima, tutti i nomi di casa prima del tuo)",
+   "slide": [
+    "posts/daily/caro_1206_134_s1.jpg",
+    "posts/daily/caro_1206_134_s2.jpg",
+    "posts/daily/caro_1206_134_s3.jpg",
+    "posts/daily/caro_1206_134_s4.jpg",
+    "posts/daily/caro_1206_134_s5.jpg",
+    "posts/daily/caro_1206_134_s6.jpg",
+    "posts/daily/caro_1206_134_s7.jpg",
+    "posts/daily/caro_1206_134_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina scura con occhiello EPISODIO 5 e la riga della quota, 6 cose su crema con «QUOTA ··· a ciascuno dei figli, per intero.», chiusura notte con logo)",
+   "modello": "tools/caro_1206.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Toccate a tutti, senza tirare a sorte.\n\nUno di voi frena di colpo e il braccio parte da solo, teso davanti a chi gli siede accanto. Lo stesso gesto, identico: il suo. E a cena, da uno qualsiasi di voi, qualcuno chiama i figli con tutti i nomi di casa, prima di quello giusto.\n\nLi avete presi da lei, interi, e adesso li fate a casa vostra. Non c'è niente da dividere. La sua voce, quella, tenetela da parte per chi verrà. NXTY è fatta per questo.\n\n🌍 EN\n\nEach of you got them, no drawing lots.\n\nOne of you brakes hard and the arm shoots out on its own, straight across whoever's in the passenger seat. Same move, exactly: hers. And at dinner, at any of your places, someone calls the kids by every name in the house before landing on the right one.\n\nYou took them from her, whole, and now you do them at home. There's nothing to split. Her voice, though, is worth keeping for those who will come. That's what NXTY is for.\n\n#NXTY #NextToYou #PersoneCare #fratelli #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento06",
+     "file": "stories/daily/1206_2030_avvento06.jpg",
+     "nota": "sesto cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «6 DICEMBRE», «Chi ti raccontava le storie, prima di dormire?» (domanda cambiata il 30/11; tre righe da 633, 508 e 443 px, con «le storie» e «di dormire?» legati), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi cinque oro tenue, il sesto pieno) e «Rispondi a questa storia», niente adesivi (batch_1206.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-04 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 81; PC non collegato alla regia: pacchetto in attesa up1204)"
   }
  ]
 }
