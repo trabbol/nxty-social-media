@@ -3936,6 +3936,40 @@
     }
    ],
    "preparato": "2026-12-05 (due giorni di scorta, campagna «Per chi verrà»; PC non collegato alla regia: pacchetto in attesa up1205; se il token torna, per la regola degli arretrati il 7/12 esce prima il 128 con questo cartello e il 135 slitta)"
+  },
+  {
+   "id": 136,
+   "data": "2026-12-08",
+   "giorno": "Martedì",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 8,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (la nevicata più grande, la merenda, l'idolo da giovani, le lettere, il complimento che ti porti dietro, la tua prima parola), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto; l'ultima parla di chi la fa: la sua prima parola, quella che si ricorda chi risponde; sottotitolo «Altre sei domande. Nessuna ha una risposta corta.»; testi anche nel documento della campagna, rev 84, controllati prima con tmp/controllo_domande_136.py",
+   "slide": [
+    "posts/daily/caro_1208_136_s1.jpg",
+    "posts/daily/caro_1208_136_s2.jpg",
+    "posts/daily/caro_1208_136_s3.jpg",
+    "posts/daily/caro_1208_136_s4.jpg",
+    "posts/daily/caro_1208_136_s5.jpg",
+    "posts/daily/caro_1208_136_s6.jpg",
+    "posts/daily/caro_1208_136_s7.jpg",
+    "posts/daily/caro_1208_136_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 8 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1208.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. Nessuna ha una risposta corta.\n\nLa nevicata più grande che hanno visto, e chi ha tirato la prima palla di neve. Cosa mangiavano a merenda, e chi gliela preparava. Il loro idolo da giovani, e se lo imitavano. A chi scrivevano le lettere, e se le hanno conservate. Il complimento che si portano dietro. E l'ultima, su di te: «Ti ricordi la mia prima parola?». Poi: a chi l'ho detta?\n\nScegline una per il prossimo pranzo, con il telefono sul tavolo, se sono d'accordo. Le risposte saranno lunghe: lasciale correre, e tieni la loro voce per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. None of them has a short answer.\n\nThe biggest snowfall they ever saw, and who threw the first snowball. What they ate for their afternoon snack, and who made it. Their idol when they were young, and whether they copied them. Who they wrote letters to, and whether they kept them. The compliment they still carry with them. And the last one, about you: \"Do you remember my first word?\". Then: who did I say it to?\n\nPick one for the next family lunch, with your phone on the table, if they're happy with it. The answers will be long: let them run, and keep their voice for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento08",
+     "file": "stories/daily/1208_2030_avvento08.jpg",
+     "nota": "ottavo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «8 DICEMBRE», «Com'era addobbato l'albero, a casa tua?» (due righe da 756 e 726 px, apostrofi stretti da k() come nel cartello 4), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi sette oro tenue, l'ottavo pieno) e «Rispondi a questa storia», niente adesivi (batch_1208.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-06 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 84; PC collegato alla regia; se il token torna prima dell'8/12, per la regola degli arretrati l'8/12 esce prima il 129 con questo cartello e il 136 slitta al 19/12)"
   }
  ]
 }
