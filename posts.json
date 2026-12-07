@@ -3970,6 +3970,33 @@
     }
    ],
    "preparato": "2026-12-06 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 84; PC collegato alla regia; se il token torna prima dell'8/12, per la regola degli arretrati l'8/12 esce prima il 129 con questo cartello e il 136 slitta al 19/12)"
+  },
+  {
+   "id": 137,
+   "data": "2026-12-09",
+   "giorno": "Mercoledì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 22,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: ha lavato le lenzuola di flanella, quelle a righe azzurre del tuo letto; si sente il lenzuolo sbattuto e piegato; prima si sbattono, così non fanno pieghe; tu tieni gli angoli e lei ti viene incontro; quando vieni, le piegate in due insieme: ti passa il modo di piegare le lenzuola in due; chiusura «ci veniamo incontro»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1209_137.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1209.py): tema della serie + il lenzuolo di flanella (preso in mano, due schiocchi della tela tesa di colpo, il lenzuolo che si distende, le mani che cercano gli angoli, le pieghe, lo schiocco che lo tira, la mano che liscia, il lenzuolo posato sulla pila), pad abbassato",
+   "caption": "Anche tua nonna ti tiene pronte le lenzuola, per quando torni?\n\nLa nonna ti manda un vocale: ha lavato le lenzuola di flanella, quelle a righe azzurre del tuo letto. Poi più di sette minuti di lenzuolo sbattuto e piegato. «Prima si sbattono. Così non fanno pieghe. Tu tieni gli angoli. Io ti vengo incontro. Quando vieni, le pieghiamo in due.»\n\nVentidue minuti e trentotto secondi per dire «ci veniamo incontro».\n\nLe lenzuola prima o poi si consumano. La sua voce che ti insegna a piegarle in due, quella, tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma keep your sheets ready for when you come back?\n\nGrandma sends you a voice note: she's washed the flannel sheets, the blue-striped ones from your bed. Then over seven minutes of the sheet being shaken out and folded. \"First you shake them. That way they don't crease. You hold the corners. I'll come towards you. When you come, we'll fold them together.\"\n\nTwenty-two minutes and thirty-eight seconds to say \"we'll meet halfway\".\n\nSheets wear out sooner or later. Her voice teaching you to fold them together is the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #inverno",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento09",
+     "file": "stories/daily/1209_2030_avvento09.jpg",
+     "nota": "nono cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «9 DICEMBRE», «Chi era il primo ad alzarsi, la mattina di Natale?» (tre righe da 657, 590 e 393 px, con «di Natale?» legato), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi otto oro tenue, il nono pieno) e «Rispondi a questa storia», niente adesivi (batch_1209.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-07 (due giorni di scorta, campagna «Per chi verrà»; PC collegato alla regia; se il token torna prima del 9/12, per la regola degli arretrati il 9/12 esce prima l'arretrato più vecchio della nonna con questo cartello e il 137 slitta)"
   }
  ]
 }

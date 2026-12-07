@@ -1,0 +1,487 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Audio ORIGINALE del reel 9/12 "Il vocale della nonna" ep. 22, generato qui senza brani di terzi.
+Stesso tema della serie: pad in Re maggiore, clic di play, due note che salgono sulle righe parlate,
+arpeggio sul cartello. Su [il lenzuolo sbattuto e piegato] il pad si abbassa e si sente il lenzuolo di flanella: preso in
+mano (un fruscio morbido), due schiocchi della tela tesa di colpo (un colpo d'aria sordo e il crack della stoffa, con la
+coda del fruscio), il lenzuolo che si distende, le mani che cercano gli angoli (due tocchi piccoli), la prima piega, gli
+angoli che si toccano, lo schiocco che lo tira, la seconda e la terza piega, la mano che liscia e il lenzuolo posato sulla
+pila (un tonfo morbido). Come le barre della forma d'onda «schiocchi e pieghe». Suono mai usato nella serie. Mai suoni
+presi da altri. Tempi = reel_1209.py."""
+import numpy as np
+from scipy.io import wavfile
+SR, DUR = 48000, 11.8
+AMP = {"schiocco": 0.055, "flanella": 0.020, "angoli": 0.030, "lisciata": 0.015, "pila": 0.060}
+N = int(SR * DUR); t_all = np.arange(N) / SR
+L = np.zeros(N); R = np.zeros(N)
+rng = np.random.default_rng(1209)
+
+def add(sig, start_s, pan=0.0):
+    i0 = int(start_s * SR); i1 = min(N, i0 + len(sig))
+    gl, gr = np.cos((pan + 1) * np.pi / 4), np.sin((pan + 1) * np.pi / 4)
+    L[i0:i1] += sig[:i1-i0] * gl * 1.41; R[i0:i1] += sig[:i1-i0] * gr * 1.41
+
+def pluck(f, amp=0.15, tau=0.30, dur=1.3):
+    t = np.arange(int(SR * dur)) / SR
+    y = (np.sin(2*np.pi*f*t)*np.exp(-t/tau) + 0.28*np.sin(2*np.pi*2*f*t)*np.exp(-t/(tau*.45))
+         + 0.08*np.sin(2*np.pi*3*f*t)*np.exp(-t/(tau*.25)))
+    return amp * y * np.minimum(1, t/0.004)
+
+def click(amp=0.07):
+    n = int(SR*0.025); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(5)/5, mode="same") - np.convolve(z, np.ones(36)/36, mode="same")
+    return amp * z * np.exp(-t/0.005)
+
+def clink(amp=0.05):
+    t = np.arange(int(SR*0.35)) / SR
+    y = sum(a*np.sin(2*np.pi*f*t) for f, a in ((1870, 1.0), (2655, .6), (3310, .45), (4790, .25)))
+    return amp * y * np.exp(-t/0.06) * np.minimum(1, t/0.002)
+
+def brusio(dur=1.45, amp=0.045):
+    """voce di televisore lontano: banda 300-3000 Hz, inviluppo a 4-6 sillabe al secondo"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(8)/8, mode="same") - np.convolve(z, np.ones(80)/80, mode="same")
+    sill = np.zeros(n); k = 0
+    while k < n:
+        lung = int(SR*rng.uniform(0.11, 0.24)); pausa = int(SR*rng.uniform(0.03, 0.09))
+        seg = np.sin(np.pi*np.arange(min(lung, n-k))/max(1, lung))**1.5
+        sill[k:k+len(seg)] = seg * rng.uniform(0.6, 1.0); k += lung + pausa
+    env = np.minimum(1, t/0.08) * np.minimum(1, (dur-t)/0.12)
+    return amp * z * sill * env
+
+def forchetta(amp=0.03):
+    """un colpo di forchetta sulla ciotola: ceramica acuta che si spegne subito, piu' un filo di rumore"""
+    n = int(SR*0.09); t = np.arange(n)/SR
+    y = sum(a*np.sin(2*np.pi*f*t) for f, a in ((2310, 1.0), (3170, .55), (4420, .3)))
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(20)/20, mode="same")
+    return amp * (y * np.exp(-t/0.012) + 0.35 * z * np.exp(-t/0.006)) * np.minimum(1, t/0.0015)
+
+def fruscio(dur=0.13, amp=0.04):
+    """dito che scorre una foto sul vetro: rumore che passa da scuro a chiaro, inviluppo morbido"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 200)
+    scuro = (np.convolve(z, np.ones(10)/10, mode="same") - np.convolve(z, np.ones(90)/90, mode="same"))[100:100+n]
+    chiaro = (np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(24)/24, mode="same"))[100:100+n]
+    w = t / dur
+    return amp * ((1-w)*scuro + w*chiaro*0.8) * np.sin(np.pi*t/dur)**2
+
+def tocco(amp=0.06):
+    n = int(SR*0.02); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(4)/4, mode="same") - np.convolve(z, np.ones(30)/30, mode="same")
+    return amp * z * np.exp(-t/0.004)
+
+def respiro(dur=0.85, amp=0.05):
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(12)/12, mode="same") - np.convolve(z, np.ones(120)/120, mode="same")
+    env = np.sin(np.pi * t / dur) ** 2
+    return amp * z * env
+
+def ferro(amp=0.05, f1=3300.0, f2=5150.0):
+    """un tocco dei ferri da maglia: due risonanze chiare che si spengono in due o tre millesimi, piu' un filo di rumore"""
+    n = int(SR*0.022); t = np.arange(n)/SR
+    y = 0.65*np.sin(2*np.pi*f1*t)*np.exp(-t/0.0022) + 0.35*np.sin(2*np.pi*f2*t + 0.7)*np.exp(-t/0.0015)
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(10)/10, mode="same")
+    return amp * (y + 0.25*z*np.exp(-t/0.0008)) * np.minimum(1, t/0.0004)
+
+def scatto(amp=0.05):
+    """uno scatto della chiavetta del carillon: rumore chiaro brevissimo con una risonanza metallica a 4,1 kHz"""
+    n = int(SR*0.018); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(8)/8, mode="same")
+    y = np.sin(2*np.pi*4100*t)*np.exp(-t/0.0018)
+    return amp * (0.55*z*np.exp(-t/0.0012) + 0.45*y) * np.minimum(1, t/0.0003)
+
+def lamella(f, amp=0.05, dur=0.9):
+    """una nota del carillon: lamella metallica, fondamentale con due armonici inarmonici (5,4 e 8,9) brevissimi"""
+    t = np.arange(int(SR*dur)) / SR
+    y = (np.sin(2*np.pi*f*t)*np.exp(-t/0.32) + 0.22*np.sin(2*np.pi*f*5.4*t)*np.exp(-t/0.03)
+         + 0.08*np.sin(2*np.pi*f*8.9*t)*np.exp(-t/0.012))
+    return amp * y * np.minimum(1, t/0.0015)
+
+def lana(dur=0.13, amp=0.03):
+    """la lana tirata dal gomitolo: rumore morbido (banda media), inviluppo a campana con un leggero tremolio"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 200)
+    z = (np.convolve(z, np.ones(6)/6, mode="same") - np.convolve(z, np.ones(40)/40, mode="same"))[100:100+n]
+    env = np.sin(np.pi*t/dur)**2 * (0.8 + 0.2*np.sin(2*np.pi*31*t))
+    return amp * z * env
+
+def scoppio(amp=0.06):
+    """uno scoppio di castagna nella padella: schiocco secco (rumore chiaro brevissimo), un colpo sordo sotto e due
+    crepitii che seguono"""
+    n = int(SR*0.12); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    hi = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(14)/14, mode="same")
+    y = 0.75*hi*np.exp(-t/0.0035) + 0.5*np.sin(2*np.pi*170*t)*np.exp(-t/0.018)
+    for d, a in ((0.028, 0.35), (0.061, 0.2)):
+        i = int(d*SR); m = int(SR*0.006)
+        y[i:i+m] += a * hi[:m] * np.exp(-np.arange(m)/SR/0.0015)
+    return amp * y * np.minimum(1, t/0.0003)
+
+def rotola(amp=0.02):
+    """una castagna che rotola e batte sulla padella di ferro: clic corto con due risonanze metalliche"""
+    n = int(SR*0.03); t = np.arange(n)/SR
+    f1, f2 = rng.uniform(1700, 2100), rng.uniform(2800, 3300)
+    y = 0.6*np.sin(2*np.pi*f1*t)*np.exp(-t/0.006) + 0.4*np.sin(2*np.pi*f2*t)*np.exp(-t/0.004)
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(16)/16, mode="same")
+    return amp * (y + 0.4*z*np.exp(-t/0.002)) * np.minimum(1, t/0.0005)
+
+def crepitio(dur, amp=0.008):
+    """il fuoco sotto la padella: tanti crepitii minuscoli a caso, circa trenta al secondo"""
+    n = int(SR*dur); out = np.zeros(n)
+    k = int(rng.exponential(SR/30))
+    while k < n - 300:
+        m = 200; tt = np.arange(m)/SR
+        z = rng.standard_normal(m)
+        z = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(10)/10, mode="same")
+        out[k:k+m] += rng.uniform(0.4, 1.0) * z * np.exp(-tt/0.0008)
+        k += int(rng.exponential(SR/30)) + 1
+    tt = np.arange(n)/SR
+    return amp * out * np.minimum(1, tt/0.08) * np.minimum(1, (dur-tt)/0.1)
+
+def scossa(inizio, colpi=14, amp=0.02, swoosh=0.010):
+    """la padella scossa una volta: le castagne che rotolano (colpi fitti al centro) e il fruscio basso del ferro"""
+    dur = 0.17
+    for s in np.sort(rng.uniform(0, dur - 0.02, colpi)):
+        add(rotola(amp=amp * (0.55 + 0.45*np.sin(np.pi*s/dur))), inizio + s, pan=rng.uniform(-0.15, 0.25))
+    n = int(SR*dur); tt = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(14)/14, mode="same") - np.convolve(z, np.ones(110)/110, mode="same")
+    add(swoosh * z * np.sin(np.pi*tt/dur)**2, inizio, pan=0.05)
+
+def interruttore(amp=0.08):
+    """lo scatto dell'interruttore della macchinetta: clac di plastica (rumore medio di pochi millesimi), un tonfo corto
+    a 240 Hz e il rimbalzo della levetta"""
+    n = int(SR*0.045); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(4)/4, mode="same") - np.convolve(z, np.ones(26)/26, mode="same")
+    y = 0.75*z*np.exp(-t/0.0022) + 0.40*np.sin(2*np.pi*240*t)*np.exp(-t/0.008)
+    i = int(0.011*SR); m = int(0.004*SR)
+    y[i:i+m] += 0.30*z[:m]*np.exp(-np.arange(m)/SR/0.0012)
+    return amp * y * np.minimum(1, t/0.0003)
+
+def motorino(dur, amp=0.03, f=208.0, su=0.14, giu=0.16):
+    """il motorino della macchinetta: ronzio con le armoniche che calano, che parte da fermo (in su secondi arriva a
+    f Hz), gira con un filo di ruvidita' e il fruscio delle spazzole, e si ferma (in giu secondi); piu' forte quando gira
+    piu' veloce"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    v = np.ones(n)
+    a = t < su; v[a] = 0.2 + 0.8*np.sin(np.pi/2*t[a]/su)
+    b = t > dur - giu; v[b] = 0.2 + 0.8*np.sin(np.pi/2*(dur - t[b])/giu)
+    ph = 2*np.pi*np.cumsum(f*v)/SR
+    y = sum(c*np.sin(k*ph + 0.4*k) for k, c in ((1, 1.0), (2, .62), (3, .40), (4, .26), (5, .16), (6, .10), (8, .05)))
+    r = rng.standard_normal(n)
+    r = np.convolve(r, np.ones(240)/240, mode="same"); r /= np.max(np.abs(r)) + 1e-9
+    sp = rng.standard_normal(n)
+    sp = np.convolve(sp, np.ones(6)/6, mode="same") - np.convolve(sp, np.ones(60)/60, mode="same")
+    env = v**1.6 * np.minimum(1, t/0.01) * np.minimum(1, (dur - t)/0.02)
+    return amp * (y*(1 + 0.18*r) + 0.35*sp) * env
+
+def fresa(dur, profilo, amp=0.03, f=3100.0):
+    """la fresa che taglia la chiave: il fischio dei denti della fresa (f Hz, con l'armonica e un anello metallico
+    inarmonico, un filo tremolante) sopra un rumore chiaro di limatura; l'intensita' segue il profilo dei denti della
+    chiave: a ogni dente la fresa morde (piu' forte e un poco piu' grave) e poi scorre"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    k = len(profilo); h = np.array(profilo, float) / max(profilo)
+    hv = np.interp(t/dur*k, np.arange(k) + 0.5, h)
+    j = rng.standard_normal(n); j = np.convolve(j, np.ones(480)/480, mode="same"); j /= np.max(np.abs(j)) + 1e-9
+    fi = f*(1 - 0.045*hv + 0.012*j)
+    ph = 2*np.pi*np.cumsum(fi)/SR
+    fischio = np.sin(ph) + 0.35*np.sin(2*ph + 0.5) + 0.30*np.sin(1.47*ph + 1.3)
+    z = rng.standard_normal(n)
+    lima = np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(14)/14, mode="same")
+    env = (0.18 + 0.82*hv**1.3) * np.minimum(1, t/0.015) * np.minimum(1, (dur - t)/0.03)
+    return amp * (0.45*fischio*(0.4 + 0.6*hv) + 1.0*lima) * env
+
+def spazzola(dur, amp=0.02):
+    """la spazzola che toglie le bave ai denti: fruscio fitto e morbido (banda media e alta) con il tremolio delle
+    setole a 38 Hz"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 400)
+    z = (np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(30)/30, mode="same"))[200:200+n]
+    env = np.sin(np.pi*t/dur)**1.2 * (0.72 + 0.28*np.sin(2*np.pi*38*t))
+    return amp * z * env
+
+def colpo(amp=0.06, k=1.0):
+    """un colpo del cucchiaio sul bordo del coperchio di latta: schiocco metallico brevissimo, quattro risonanze del
+    coperchio smorzate dalla guarnizione (k sposta un poco l'altezza: il colpo cade ogni volta in un punto diverso del
+    bordo), il tonfo sordo del vetro pieno di sugo e un filo di squillo del cucchiaio"""
+    n = int(SR*0.16); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(9)/9, mode="same")
+    lat = sum(a*np.sin(2*np.pi*f*k*t + ph)*np.exp(-t/d) for f, a, d, ph in
+              ((1460, 1.0, 0.020, 0.0), (2930, .55, 0.014, 0.9), (4610, .32, 0.009, 1.7), (6840, .18, 0.006, 2.3)))
+    vetro = np.sin(2*np.pi*410*t)*np.exp(-t/0.018)
+    cucchiaio = np.sin(2*np.pi*3260*t + 0.4)*np.exp(-t/0.09)
+    y = 0.55*z*np.exp(-t/0.0012) + 0.60*lat + 0.45*vetro + 0.06*cucchiaio
+    return amp * y * np.minimum(1, t/0.0002)
+
+def leva(dur=0.16, amp=0.012):
+    """il cucchiaio che fa leva sotto il bordo del coperchio: sfregamento di metallo su metallo a scatti (attrito che si
+    attacca e si stacca, circa 150 scatti al secondo) con la risonanza chiara del coperchio, sempre piu' forte"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    out = np.zeros(n)
+    k = 0
+    while k < n - 240:
+        m = 200; tt = np.arange(m)/SR
+        z = rng.standard_normal(m)
+        z = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(7)/7, mode="same")
+        g = z*np.exp(-tt/0.0009) + 0.5*np.sin(2*np.pi*rng.uniform(2800, 3400)*tt)*np.exp(-tt/0.0025)
+        out[k:k+m] += rng.uniform(0.5, 1.0) * g
+        k += int(SR/rng.uniform(120, 180))
+    env = (0.35 + 0.65*t/dur) * np.minimum(1, t/0.01) * np.minimum(1, (dur - t)/0.012)
+    return amp * out * env
+
+def toc(amp=0.07):
+    """il toc del coperchio che cede: lo scatto del bottone del sottovuoto (schiocco chiaro e una risonanza di latta a
+    1,25 kHz che si spegne subito) e il corpo piu' basso del coperchio che si flette"""
+    n = int(SR*0.09); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(12)/12, mode="same")
+    y = (0.70*z*np.exp(-t/0.0016) + 0.85*np.sin(2*np.pi*1250*t)*np.exp(-t/0.010)
+         + 0.30*np.sin(2*np.pi*2710*t + 0.6)*np.exp(-t/0.006) + 0.55*np.sin(2*np.pi*330*t)*np.exp(-t/0.016))
+    return amp * y * np.minimum(1, t/0.0002)
+
+def soffio(dur=0.09, amp=0.016):
+    """l'aria che entra nel barattolo quando cede il sottovuoto: un soffio chiaro (rumore alto) che parte di colpo e si
+    spegne in pochi centesimi"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 200)
+    z = (z[1:] - z[:-1])[100:100+n]
+    z = np.convolve(z, np.ones(2)/2, mode="same")
+    return amp * z * np.exp(-t/0.022) * np.minimum(1, t/0.002)
+
+def giro(dur=0.20, amp=0.016):
+    """il coperchio che gira sul filetto del vetro: attrito a grani irregolari (da 35 a 70 al secondo, ognuno uno
+    sfregamento metallico di pochi millesimi) con un filo di risonanza del vetro, forte all'inizio e poi piu' leggero"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    out = np.zeros(n)
+    k = int(SR*0.004)
+    while k < n - 400:
+        m = int(SR*rng.uniform(0.003, 0.007)); tt = np.arange(m)/SR
+        z = rng.standard_normal(m)
+        z = np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(16)/16, mode="same")
+        g = z*np.sin(np.pi*tt/(m/SR)) + 0.25*np.sin(2*np.pi*640*tt)*np.exp(-tt/0.004)
+        out[k:k+m] += rng.uniform(0.5, 1.0) * g
+        k += int(SR/rng.uniform(35, 70))
+    env = (1.0 - 0.6*t/dur) * np.minimum(1, t/0.008) * np.minimum(1, (dur - t)/0.02)
+    return amp * out * env
+
+def posato(amp=0.05):
+    """il barattolo posato sul tavolo di legno: tonfo basso a 120 Hz, il legno a 260 Hz e due risonanze corte del vetro"""
+    n = int(SR*0.12); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    z = np.convolve(z, np.ones(5)/5, mode="same") - np.convolve(z, np.ones(40)/40, mode="same")
+    y = (0.80*np.sin(2*np.pi*120*t)*np.exp(-t/0.020) + 0.45*np.sin(2*np.pi*260*t)*np.exp(-t/0.012)
+         + 0.25*np.sin(2*np.pi*1050*t)*np.exp(-t/0.008) + 0.12*np.sin(2*np.pi*2340*t + 0.8)*np.exp(-t/0.005)
+         + 0.35*z*np.exp(-t/0.002))
+    return amp * y * np.minimum(1, t/0.0008)
+
+def pedale(amp=0.05):
+    """il pedale della macchina da cucire premuto: il tonfo morbido della scarpa sulla plastica (140 Hz, con un poco di
+    310 Hz) e, nove millesimi dopo, lo scatto del reostato sotto (rumore medio di due millesimi e una risonanza di
+    plastica a 1,9 kHz)"""
+    n = int(SR*0.07); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    mid = np.convolve(z, np.ones(4)/4, mode="same") - np.convolve(z, np.ones(30)/30, mode="same")
+    y = 0.85*np.sin(2*np.pi*140*t)*np.exp(-t/0.016) + 0.30*np.sin(2*np.pi*310*t + 0.4)*np.exp(-t/0.008)
+    i = int(0.009*SR); m = n - i; tt = np.arange(m)/SR
+    y[i:] += 0.45*mid[:m]*np.exp(-tt/0.002) + 0.30*np.sin(2*np.pi*1900*tt)*np.exp(-tt/0.004)
+    return amp * y * np.minimum(1, t/0.002)
+
+def motore(dur, vel, amp=0.03, f=95.0):
+    """il motore della macchina da cucire: ronzio a f Hz con le armoniche e il sibilo della cinghia (7,3 volte f), che
+    segue il pedale (vel: punti (secondi, velocita' da 0 a 1): da fermo prende i giri, a meta' pedale gira piu' basso e
+    piu' piano), con un filo di fruscio delle spazzole"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    ts, vs = zip(*vel); v = np.interp(t, ts, vs)
+    ph = 2*np.pi*np.cumsum(f*np.maximum(v, 0.12))/SR
+    y = sum(c*np.sin(k*ph + 0.3*k) for k, c in ((1, 1.0), (2, .70), (3, .48), (4, .30), (5, .18), (6, .12), (8, .06)))
+    cinghia = np.sin(7.3*ph + 0.2)
+    sp = rng.standard_normal(n)
+    sp = np.convolve(sp, np.ones(5)/5, mode="same") - np.convolve(sp, np.ones(50)/50, mode="same")
+    env = v**1.5 * np.minimum(1, t/0.008) * np.minimum(1, (dur - t)/0.015)
+    return amp * (y + 0.18*cinghia + 0.30*sp) * env
+
+def punto(amp=0.05, k=1.0):
+    """un punto della macchina da cucire: il tic dell'ago che scende (due risonanze metalliche chiare di due o tre
+    millesimi), il colpo della barra dell'ago a 760 Hz, il tuc sordo dell'ago nella stoffa e, 22 millesimi dopo, il tic
+    piu' leggero del crochet che prende il filo (k sposta un poco l'altezza: nessun punto uguale all'altro)"""
+    n = int(SR*0.06); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    hi = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(10)/10, mode="same")
+    mid = np.convolve(z, np.ones(6)/6, mode="same") - np.convolve(z, np.ones(48)/48, mode="same")
+    tic = 0.7*np.sin(2*np.pi*3850*k*t)*np.exp(-t/0.0026) + 0.3*np.sin(2*np.pi*5470*k*t + 0.6)*np.exp(-t/0.0016)
+    barra = np.sin(2*np.pi*760*k*t)*np.exp(-t/0.009) + 0.4*np.sin(2*np.pi*1310*k*t + 0.3)*np.exp(-t/0.005)
+    y = 0.45*hi*np.exp(-t/0.0009) + 0.55*tic + 0.55*barra + 0.30*mid*np.exp(-t/0.004)
+    i = int(0.022*SR); m = n - i; tt = np.arange(m)/SR
+    y[i:] += 0.35*(np.sin(2*np.pi*2960*k*tt + 1.1)*np.exp(-tt/0.002) + 0.5*hi[:m]*np.exp(-tt/0.0008))
+    return amp * y * np.minimum(1, t/0.0003)
+
+def piedino(amp=0.05, su=True):
+    """la leva del piedino premistoffa: un clac di metallo (rumore chiaro di un millesimo e mezzo, risonanze a 2,2 e
+    3,6 kHz); quando la leva scende il clac e' piu' basso e piu' sordo, con il piedino che batte sulla placca (290 Hz)"""
+    n = int(SR*0.05); t = np.arange(n)/SR
+    k = 1.0 if su else 0.84
+    z = rng.standard_normal(n)
+    hi = np.convolve(z, np.ones(2)/2, mode="same") - np.convolve(z, np.ones(12)/12, mode="same")
+    y = (0.60*hi*np.exp(-t/0.0015) + 0.50*np.sin(2*np.pi*2200*k*t)*np.exp(-t/0.006)
+         + 0.30*np.sin(2*np.pi*3600*k*t + 0.7)*np.exp(-t/0.004)
+         + (0.15 if su else 0.45)*np.sin(2*np.pi*290*t)*np.exp(-t/0.012))
+    return amp * y * np.minimum(1, t/0.0003)
+
+def stoffa(dur=0.06, amp=0.02):
+    """la stoffa girata sotto l'ago: fruscio morbido di tessuto (rumore di banda media e bassa) che sale e scende, con
+    la trama che gratta un poco (tremolio a 47 Hz)"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 200)
+    z = (np.convolve(z, np.ones(7)/7, mode="same") - np.convolve(z, np.ones(70)/70, mode="same"))[100:100+n]
+    env = np.sin(np.pi*t/dur)**2 * (0.75 + 0.25*np.sin(2*np.pi*47*t))
+    return amp * z * env
+
+def strappo(amp=0.05):
+    """il filo strappato a mano, niente forbici: il filo che si tende (un sibilo chiarissimo che cresce in 18 millesimi)
+    e lo schiocco secco quando si rompe, con un filo di risonanza a 5,2 kHz"""
+    n = int(SR*0.045); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 201)
+    hi = (z[1:] - z[:-1])[100:100+n]
+    i = int(0.018*SR)
+    tende = np.zeros(n); tende[:i] = 0.18*hi[:i]*(t[:i]/0.018)**2
+    tt = np.maximum(t - 0.018, 0)
+    rompe = (t >= 0.018)*(0.80*hi*np.exp(-tt/0.0008) + 0.35*np.sin(2*np.pi*5200*tt)*np.exp(-tt/0.0014))
+    return amp * (tende + rompe)
+
+def legnetto(amp=0.05, k=1.0):
+    """un numero della tombola (un cilindretto di legno) che batte contro gli altri nel sacchetto: un clic secco di legno
+    (due risonanze chiare a 2,35 e 3,8 kHz di quattro e due millesimi e mezzo, il corpo a 1,15 kHz di sei millesimi) e un
+    granello di rumore all'attacco; k sposta l'altezza: nessun numero suona uguale all'altro"""
+    n = int(SR*0.03); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    hi = np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(24)/24, mode="same")
+    y = (0.75*np.sin(2*np.pi*2350*k*t)*np.exp(-t/0.004) + 0.45*np.sin(2*np.pi*3800*k*t + 0.6)*np.exp(-t/0.0025)
+         + 0.55*np.sin(2*np.pi*1150*k*t + 0.3)*np.exp(-t/0.006) + 0.6*hi*np.exp(-t/0.0006))
+    return amp * y * np.minimum(1, t/0.0003)
+
+def sacco(dur=0.2, amp=0.012):
+    """il sacchetto di stoffa della tombola mosso in mano: un fruscio di tela (rumore fra 0,8 e 6 kHz circa) con piccole
+    onde lente, come le pieghe che si spostano"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 200)
+    band = (np.convolve(z, np.ones(4)/4, mode="same") - np.convolve(z, np.ones(30)/30, mode="same"))[100:100+n]
+    ond = 0.55 + 0.45*np.abs(np.sin(2*np.pi*rng.uniform(7, 11)*t + rng.uniform(0, 3)))
+    env = np.minimum(1, t/0.02) * np.minimum(1, (dur - t)/0.04)
+    return amp * band * ond * env
+
+def numero_posato(amp=0.06, k=1.0):
+    """un numero pescato e posato sul tavolo: il toc del cilindretto di legno sul legno del tavolo (1,05 e 2,6 kHz, di
+    diciotto e otto millesimi), il tonfo sordo del tavolo a 190 Hz e un clic d'attacco"""
+    n = int(SR*0.12); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    hi = np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(20)/20, mode="same")
+    y = (0.80*np.sin(2*np.pi*1050*k*t)*np.exp(-t/0.018) + 0.45*np.sin(2*np.pi*2600*k*t + 0.5)*np.exp(-t/0.008)
+         + 0.50*np.sin(2*np.pi*190*t)*np.exp(-t/0.015) + 0.5*hi*np.exp(-t/0.0008))
+    return amp * y * np.minimum(1, t/0.0004)
+
+def grappolo(inizio, g, n=6, amp=0.05):
+    """una scossa del sacchetto: i numeri che battono fra loro, un grappolo di n clic in 45 millesimi, piu' forti al centro"""
+    for c in range(n):
+        dt = rng.uniform(0, 0.045)
+        a = amp * g * rng.uniform(0.45, 1.0) * (1 - 0.5*abs(dt - 0.0225)/0.0225)
+        add(legnetto(amp=a, k=rng.uniform(0.85, 1.2)), inizio + dt, pan=rng.uniform(-0.15, 0.25))
+
+def lenzuolo_schiocco(amp=0.06, k=1.0):
+    """lo schiocco del lenzuolo sbattuto: la tela che si tende di colpo; un colpo d'aria sordo (150 Hz e rumore sotto i
+    300 Hz, una trentina di millesimi), il crack della stoffa a banda larga (rumore fra 0,5 e 6 kHz che si spegne in 25
+    millesimi) e una coda di fruscio che si apre (120 millesimi); k sposta l'altezza del colpo"""
+    n = int(SR*0.22); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    band = np.convolve(z, np.ones(3)/3, mode="same") - np.convolve(z, np.ones(40)/40, mode="same")
+    low = np.convolve(rng.standard_normal(n), np.ones(60)/60, mode="same")
+    y = (band*np.exp(-t/0.025) + 0.9*np.sin(2*np.pi*150*k*t)*np.exp(-t/0.03) + 2.5*low*np.exp(-t/0.04)
+         + 0.35*band*np.exp(-t/0.12)*np.minimum(1, t/0.01))
+    return amp * y * np.minimum(1, t/0.0015)
+
+def flanella_fruscio(dur=0.2, amp=0.012):
+    """il fruscio morbido della flanella che scorre fra le mani: rumore piu' basso e piu' tondo della tela del sacchetto
+    (fra 0,3 e 3 kHz circa) con un respiro lento"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 400)
+    band = (np.convolve(z, np.ones(8)/8, mode="same") - np.convolve(z, np.ones(80)/80, mode="same"))[200:200+n]
+    ond = 0.6 + 0.4*np.sin(2*np.pi*rng.uniform(3, 5)*t + rng.uniform(0, 3))
+    env = np.minimum(1, t/0.03) * np.minimum(1, (dur - t)/0.05)
+    return amp * band * ond * env
+
+def mani_angoli(amp=0.03):
+    """le mani che trovano gli angoli: un piccolo tocco di stoffa (rumore breve fra 1 e 4 kHz, una dozzina di millesimi)"""
+    n = int(SR*0.05); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    band = np.convolve(z, np.ones(4)/4, mode="same") - np.convolve(z, np.ones(16)/16, mode="same")
+    return amp * band * np.exp(-t/0.012) * np.minimum(1, t/0.001)
+
+def lisciata_mano(dur=0.25, amp=0.01):
+    """la mano che liscia il lenzuolo piegato: un fruscio lungo e piano che sale e scende"""
+    n = int(SR*dur); t = np.arange(n)/SR
+    z = rng.standard_normal(n + 200)
+    band = (np.convolve(z, np.ones(5)/5, mode="same") - np.convolve(z, np.ones(50)/50, mode="same"))[100:100+n]
+    return amp * band * np.sin(np.pi*t/dur)**2
+
+def pila_posata(amp=0.05):
+    """il lenzuolo piegato posato sulla pila: un tonfo morbido (110 Hz e rumore basso, una cinquantina di millesimi) e un
+    soffio di stoffa"""
+    n = int(SR*0.16); t = np.arange(n)/SR
+    z = rng.standard_normal(n)
+    low = np.convolve(z, np.ones(40)/40, mode="same")
+    band = np.convolve(z, np.ones(4)/4, mode="same") - np.convolve(z, np.ones(30)/30, mode="same")
+    y = 0.9*np.sin(2*np.pi*110*t)*np.exp(-t/0.05) + 3.0*low*np.exp(-t/0.06) + 0.4*band*np.exp(-t/0.03)
+    return amp * y * np.minimum(1, t/0.003)
+
+pad = np.zeros(N)
+for f, a in ((146.83, .020), (220.00, .015), (369.99, .011)):
+    for d in (-0.5, 0.5):
+        pad += a*np.sin(2*np.pi*(f+d)*t_all)
+env = np.minimum(1, t_all/0.6) * np.clip((DUR - t_all)/0.8, 0, 1)
+giu = np.ones(N)                                   # il pad si abbassa mentre si sbatte e si piega il lenzuolo (2.7 - 4.2 s)
+a, b = (t_all >= 2.7) & (t_all < 2.9), (t_all >= 4.05) & (t_all < 4.25)
+giu[a] = 1 - (t_all[a]-2.7)/0.2*0.65
+giu[(t_all >= 2.9) & (t_all < 4.05)] = 0.35
+giu[b] = 0.35 + (t_all[b]-4.05)/0.2*0.65
+pad *= env * giu * (0.85 + 0.15*np.sin(2*np.pi*0.25*t_all))
+L += pad; R += pad
+
+add(click(), 0.02, pan=-0.2)
+for k, s in enumerate((0.0, 1.30, 4.20, 5.70, 7.10)):              # righe parlate
+    p = 0.18 if k % 2 == 0 else -0.18
+    add(pluck(587.33), s + 0.05, pan=p); add(pluck(880.00), s + 0.125, pan=p)
+# [il lenzuolo sbattuto e piegato], come le barre della forma d'onda «schiocchi e pieghe» (reel_1209.py: le barre del
+# lenzuolo si riempiono fra 2,70 e 4,18 s, una ogni 0,1095 s): preso in mano (barra bassa, 2,748), due schiocchi (barre
+# alte, 2,858 e 2,967), il lenzuolo che si distende (media, 3,077), le mani che cercano gli angoli (basse, 3,186 e 3,296), la
+# prima piega (media, 3,405), gli angoli che si toccano (bassa, 3,515), lo schiocco che lo tira (alta, 3,624), la seconda
+# piega (media, 3,734), gli angoli (bassa, 3,843), la terza piega (media, 3,953), la mano che liscia (bassa, 4,062), il
+# lenzuolo posato sulla pila (media-alta, 4,172)
+add(flanella_fruscio(0.10, amp=AMP["flanella"]*0.7), 2.71, pan=0.05)          #  il lenzuolo preso in mano
+add(lenzuolo_schiocco(amp=AMP["schiocco"]), 2.84, pan=-0.05)                   #  il primo schiocco
+add(lenzuolo_schiocco(amp=AMP["schiocco"]*1.05, k=0.95), 2.95, pan=0.05)       #  il secondo schiocco
+add(flanella_fruscio(0.16, amp=AMP["flanella"]*0.8), 3.03, pan=0.0)            #  il lenzuolo che si distende
+for s in (3.17, 3.28):                                                          #  le mani che cercano gli angoli
+    add(mani_angoli(amp=AMP["angoli"]), s, pan=0.1)
+add(flanella_fruscio(0.14, amp=AMP["flanella"]), 3.36, pan=0.05)               #  la prima piega
+add(mani_angoli(amp=AMP["angoli"]*1.3), 3.50, pan=-0.05)                       #  gli angoli che si toccano
+add(lenzuolo_schiocco(amp=AMP["schiocco"]*0.85, k=1.05), 3.60, pan=0.0)        #  lo schiocco che lo tira
+add(flanella_fruscio(0.13, amp=AMP["flanella"]*0.95), 3.69, pan=0.05)          #  la seconda piega
+add(mani_angoli(amp=AMP["angoli"]*0.9), 3.83, pan=0.1)                         #  gli angoli
+add(flanella_fruscio(0.12, amp=AMP["flanella"]*0.85), 3.91, pan=0.0)           #  la terza piega
+add(lisciata_mano(0.12, amp=AMP["lisciata"]), 4.00, pan=0.0)                   #  la mano che liscia
+add(pila_posata(amp=AMP["pila"]), 4.13, pan=-0.05)                             #  il lenzuolo posato sulla pila
+for j, f in enumerate((146.83, 220.00, 293.66, 369.99, 440.00)):    # cartello
+    add(pluck(f, amp=0.11, tau=1.1, dur=2.4), 9.35 + j*0.045, pan=(-0.3 + j*0.15))
+
+st = np.stack([L, R], axis=1); st /= np.max(np.abs(st)) / 0.70
+wavfile.write("/home/claude/nxty/demo/audio_1209.wav", SR, (st*32767).astype(np.int16))
+print("audio ok", DUR, "s")
