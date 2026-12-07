@@ -1,13 +1,13 @@
 {
- "ultimo_giro": "2026-12-06T22:27:14Z",
+ "ultimo_giro": "2026-12-07T00:28:04Z",
  "evento": "schedule",
- "slot": "post",
+ "slot": "storia",
  "dry_run": false,
  "token_ok": false,
  "account": null,
  "azioni": [],
  "errori": [
-  "token non valido o scaduto: Error validating access token: Session has expired on Thursday, 03-Dec-26 11:00:00 PST. The current time is Sunday, 06-Dec-26 14:27:15 PST. (code 190, subcode 463)"
+  "token non valido o scaduto: Error validating access token: Session has expired on Thursday, 03-Dec-26 11:00:00 PST. The current time is Sunday, 06-Dec-26 16:28:04 PST. (code 190, subcode 463)"
  ],
  "allineato": true
 }
