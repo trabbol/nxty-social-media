@@ -3997,6 +3997,33 @@
     }
    ],
    "preparato": "2026-12-07 (due giorni di scorta, campagna «Per chi verrà»; PC collegato alla regia; se il token torna prima del 9/12, per la regola degli arretrati il 9/12 esce prima l'arretrato più vecchio della nonna con questo cartello e il 137 slitta)"
+  },
+  {
+   "id": 138,
+   "data": "2026-12-10",
+   "giorno": "Giovedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": 14,
+   "tema": "direttiva 43 - campagna «Per chi verrà» (a dicembre ci si avvicina al Natale, senza presepe e senza i temi dei cartelli dell'Avvento: qui il freddo sulla finestra): Giorgia, 34 anni, registra per la figlia Emma, 5 anni, che oggi, 10 dicembre, ha scritto il suo nome sul vetro appannato, con la E al contrario (ha detto che così si legge da fuori), e lei quel vetro non lo pulisce più; trentanove anni dopo Emma, 44 anni, le risponde che oggi sua figlia ha scritto il suo nome sul vetro appannato e le ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 85 dell'8/12); riga «Una storia immaginata»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1210_138.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1210.py: pad in Re che passa a Sol, i tic del contatore per i 39 anni, diradati a non meno di 14 ms (36 su 39, distanza minima 14,2 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie: il cigolio del dito che scrive sul vetro appannato, la E al contrario in quattro tratti sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2065.\n\nGiorgia ha 34 anni e oggi, 10 dicembre, sua figlia Emma, 5 anni, ha scritto il suo nome sul vetro appannato della finestra. Con la E al contrario. Ha detto che così si legge da fuori. Lei le registra un messaggio: quel vetro non lo pulisce più.\n\nTrentanove anni dopo Emma le risponde: oggi sua figlia ha scritto il suo nome sul vetro appannato, con la E al contrario, ha detto che così si legge da fuori, e adesso è lei che quel vetro non lo pulisce più.\n\nCerte cose si tramandano solo a voce. NXTY è fatta per tenerla, per chi verrà.\n\nUna storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2065.\n\nGiorgia is 34, and today, December 10th, her daughter Emma, who is 5, wrote her name on the fogged-up window. With the E backwards. She said that way it reads from outside. Giorgia records a message for her: she is never cleaning that window again.\n\nThirty-nine years later Emma answers her: today her daughter wrote her name on the fogged-up window, with the E backwards, she said that way it reads from outside, and now Emma is the one who will never clean that window again.\n\nSome things are only passed down by voice. NXTY is made to keep it, for those who will come.\n\nAn imagined story.\n\n#NXTY #NextToYou #PersoneCare #mamma #inverno",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento10",
+     "file": "stories/daily/1210_2030_avvento10.jpg",
+     "nota": "decimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «10 DICEMBRE», «Che profumo aveva la cucina, a Natale?» (due righe da 724 e 704 px, con «la cucina» legato), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi nove oro tenue, il decimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1210.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-08 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 85; PC collegato alla regia; token Meta non rinnovato: se torna prima del 10/12, per la regola degli arretrati il 10/12 esce prima il 131 con questo cartello e il 138 slitta)"
   }
  ]
 }
