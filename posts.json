@@ -4024,6 +4024,33 @@
     }
    ],
    "preparato": "2026-12-08 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 85; PC collegato alla regia; token Meta non rinnovato: se torna prima del 10/12, per la regola degli arretrati il 10/12 esce prima il 131 con questo cartello e il 138 slitta)"
+  },
+  {
+   "id": 139,
+   "data": "2026-12-11",
+   "giorno": "Venerdì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": 15,
+   "tema": "direttiva 43 - campagna «Per chi verrà» (a dicembre ci si avvicina al Natale, senza presepe e senza i temi dei cartelli dell'Avvento: qui la pista di pattinaggio): Michele, 38 anni, registra per la figlia Nina, 6 anni, che oggi, 11 dicembre, è andata sui pattini per la prima volta, sette cadute in un pomeriggio (ha detto che il ghiaccio era rotto), e lui ha fatto finta di crederci; quarantuno anni dopo Nina, 47 anni, gli risponde che oggi sua figlia è andata sui pattini per la prima volta e gli ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 86 del 9/12); riga «Una storia immaginata»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1211_139.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1211.py: pad in Re che passa a Sol, i tic del contatore per i 41 anni, diradati a non meno di 14 ms (36 su 41, distanza minima 14,4 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie: le lame dei pattini sul ghiaccio, tre spinte e la frenata sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2067.\n\nMichele ha 38 anni e oggi, 11 dicembre, sua figlia Nina, 6 anni, è andata sui pattini per la prima volta. Sette cadute in un pomeriggio. Ha detto che il ghiaccio era rotto. Lui le registra un messaggio: ha fatto finta di crederci.\n\nQuarantuno anni dopo Nina gli risponde: oggi sua figlia è andata sui pattini per la prima volta, sette cadute in un pomeriggio, ha detto che il ghiaccio era rotto, e adesso è lei che fa finta di crederci.\n\nCerte cose si tramandano solo a voce. NXTY è fatta per tenerla, per chi verrà.\n\nUna storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2067.\n\nMichele is 38, and today, December 11th, his daughter Nina, who is 6, went ice skating for the first time. Seven falls in one afternoon. She said the ice was broken. He records a message for her: he pretended to believe her.\n\nForty-one years later Nina answers him: today her daughter went ice skating for the first time, seven falls in one afternoon, she said the ice was broken, and now Nina is the one pretending to believe her.\n\nSome things are only passed down by voice. NXTY is made to keep it, for those who will come.\n\nAn imagined story.\n\n#NXTY #NextToYou #PersoneCare #papà #pattinaggio",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento11",
+     "file": "stories/daily/1211_2030_avvento11.jpg",
+     "nota": "undicesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «11 DICEMBRE», «Che cosa si preparava insieme, nei giorni prima di Natale?» (tre righe da 805, 615 e 605 px, con «prima di Natale?» legato), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi dieci oro tenue, l'undicesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1211.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-09 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 86; PC non collegato alla regia: pacchetto in attesa up1209; token Meta non rinnovato: se torna prima dell'11/12, per la regola degli arretrati l'11/12 esce prima il 132 con questo cartello e il 139 slitta)"
   }
  ]
 }
