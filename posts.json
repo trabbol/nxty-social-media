@@ -4051,6 +4051,40 @@
     }
    ],
    "preparato": "2026-12-09 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 86; PC non collegato alla regia: pacchetto in attesa up1209; token Meta non rinnovato: se torna prima dell'11/12, per la regola degli arretrati l'11/12 esce prima il 132 con questo cartello e il 139 slitta)"
+  },
+  {
+   "id": 140,
+   "data": "2026-12-12",
+   "giorno": "Sabato",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le frasi che giuravi di non dire",
+   "episodio": 10,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: le frasi dei genitori come prima eredità, che adesso dici tu (ep. 10, il primo dei sabati alterni di dicembre, il prossimo il 26/12; sottotitolo «Altre sei. Con il primo freddo.»: Copriti, che fuori si gela / Non toccare il termostato / Hai messo la canottiera? / Togliti le scarpe, che ho lavato per terra / Metti il cappello, il calore esce dalla testa / Chiudi la porta, non riscaldiamo mica la strada, firmata da due generazioni, nonno e papà; testi scritti prima nel documento della campagna, rev 87, e controllati con tmp/controllo_giuravi_140.py; niente temi dei cartelli dell'Avvento); chiusura fissa della serie sulla voce da tenere",
+   "slide": [
+    "posts/daily/caro_1212_140_s1.jpg",
+    "posts/daily/caro_1212_140_s2.jpg",
+    "posts/daily/caro_1212_140_s3.jpg",
+    "posts/daily/caro_1212_140_s4.jpg",
+    "posts/daily/caro_1212_140_s5.jpg",
+    "posts/daily/caro_1212_140_s6.jpg",
+    "posts/daily/caro_1212_140_s7.jpg",
+    "posts/daily/caro_1212_140_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina notte con occhiello EPISODIO 10, 6 frasi su crema, chiusura notte con logo)",
+   "modello": "tools/caro_1212.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Basta il primo freddo e ti escono tutte, una dopo l'altra.\n\nTuo figlio rientra, lascia la porta spalancata e ti scappa: «chiudi la porta, non riscaldiamo mica la strada». La diceva tuo nonno a tuo padre, e tuo padre a te, con la mano già sulla maniglia. E tu, a quindici anni, sbuffavi e giuravi che non l'avresti mai detta.\n\nQueste frasi si tirano fuori ogni inverno, insieme ai maglioni. La voce con cui te le dicevano, invece, va tenuta da parte, per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nThe first cold snap is all it takes, and out they come, one after another.\n\nYour kid comes in, leaves the door wide open, and it slips out: \"close the door, we're not heating the street\". Your grandfather used to say it to your father, and your father to you, hand already on the handle. And at fifteen you huffed and swore you'd never say it.\n\nThese phrases come out every winter, along with the sweaters. The voice they were said in is worth keeping, for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #genitori #inverno",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento12",
+     "file": "stories/daily/1212_2030_avvento12.jpg",
+     "nota": "dodicesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «12 DICEMBRE», «Chi arrivava sempre in ritardo al pranzo di Natale?» (tre righe da 453, 586 e 716 px, con «sempre in ritardo» e «al pranzo di Natale?» legati, invece di 802, 638 e 315), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi undici oro tenue, il dodicesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1212.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-10 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 87; PC non collegato alla regia: pacchetto in attesa up1210; token Meta non rinnovato: il carosello si prepara lo stesso; il sabato alterno dei giuravi non ha arretrati)"
   }
  ]
 }
