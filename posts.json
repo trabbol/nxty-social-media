@@ -4085,6 +4085,40 @@
     }
    ],
    "preparato": "2026-12-10 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 87; PC non collegato alla regia: pacchetto in attesa up1210; token Meta non rinnovato: il carosello si prepara lo stesso; il sabato alterno dei giuravi non ha arretrati)"
+  },
+  {
+   "id": 141,
+   "data": "2026-12-13",
+   "giorno": "Domenica",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "L'eredità che non si divide",
+   "episodio": 6,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: sei cose che i figli prendono intere dalla madre, al presente e con i genitori vivi, niente notaio (ep. 6, sottotitolo «Altre sei. Quando vi ritrovate, si vede subito.»; testi scritti prima nel documento della campagna, rev 88-90, e controllati con tmp/controllo_cose_141.py: gli occhiali in testa cercati ovunque, la radio accesa per compagnia, il dito bagnato per girare le pagine, l'aria da cambiare anche a dicembre, il pisolino sul divano mai ammesso, la buonanotte urlata dal corridoio; la didascalia chiude sulla voce della buonanotte)",
+   "slide": [
+    "posts/daily/caro_1213_141_s1.jpg",
+    "posts/daily/caro_1213_141_s2.jpg",
+    "posts/daily/caro_1213_141_s3.jpg",
+    "posts/daily/caro_1213_141_s4.jpg",
+    "posts/daily/caro_1213_141_s5.jpg",
+    "posts/daily/caro_1213_141_s6.jpg",
+    "posts/daily/caro_1213_141_s7.jpg",
+    "posts/daily/caro_1213_141_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina scura con occhiello EPISODIO 6 e la riga della quota, 6 cose su crema con «QUOTA ··· a ciascuno dei figli, per intero.», chiusura notte con logo)",
+   "modello": "tools/caro_1213.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Quando vi ritrovate, si vede subito.\n\nUno di voi cerca gli occhiali per tutta la casa, e li ha in testa. Un altro si addormenta sul divano e poi dice che riposava gli occhi. E la sera la buonanotte arriva dal corridoio, a voce alta, per tutti.\n\nLi avete presi da lei, interi. Non c'è niente da dividere. La sua voce, quella della buonanotte dal corridoio, tenetela da parte per chi verrà. NXTY è fatta per questo.\n\n🌍 EN\n\nWhen you get together, it shows right away.\n\nOne of you searches the whole house for their glasses, and they're on their head. Another falls asleep on the sofa and then says they were resting their eyes. And at night the goodnight comes from the hallway, out loud, for everyone.\n\nYou took them from her, whole. There's nothing to split. Her voice, the one saying goodnight from the hallway, is worth keeping for those who will come. That's what NXTY is for.\n\n#NXTY #NextToYou #PersoneCare #fratelli #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento13",
+     "file": "stories/daily/1213_2030_avvento13.jpg",
+     "nota": "tredicesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «13 DICEMBRE», «Chi portava i regali, a casa tua: Babbo Natale, Gesù Bambino o Santa Lucia?» (quattro righe da 710, 873, 502 e 544 px, con «a casa tua:», «Babbo Natale», «Gesù Bambino» e «o Santa Lucia?» legati, invece di 763, 820, 773 e 273), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi dodici oro tenue, il tredicesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1213.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-11 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 88-90; PC non collegato alla regia: pacchetto in attesa up1211; token Meta non rinnovato: il carosello si prepara lo stesso; se il token torna prima del 13/12, per la regola degli arretrati il 13/12 esce il 134 con questo cartello e il 141 slitta al 20/12)"
   }
  ]
 }
