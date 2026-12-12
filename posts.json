@@ -4119,6 +4119,33 @@
     }
    ],
    "preparato": "2026-12-11 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 88-90; PC non collegato alla regia: pacchetto in attesa up1211; token Meta non rinnovato: il carosello si prepara lo stesso; se il token torna prima del 13/12, per la regola degli arretrati il 13/12 esce il 134 con questo cartello e il 141 slitta al 20/12)"
+  },
+  {
+   "id": 142,
+   "data": "2026-12-14",
+   "giorno": "Lunedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 23,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: è stata al mercato e ti ha preso le arance; si sentono il sacchetto di carta e le arance posate sul tavolo; non si guardano, si pesano in mano; la più pesante ha più succo; sabato le scegli tu: ti passa come si scelgono le arance; chiusura «vieni con me»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1214_142.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1214.py): tema della serie + la spesa (il sacchetto di carta preso in mano e aperto, le prime tre arance posate sul tavolo di legno, la mano che cerca nel sacchetto, la quarta arancia, l'arancia pesata in mano, quella messa da parte, il sacchetto piegato in due e posato), pad abbassato",
+   "caption": "Anche tua nonna sceglie le arance una per una?\n\nLa nonna ti manda un vocale: è stata al mercato e ti ha preso le arance. Poi più di otto minuti di sacchetto di carta e di arance posate sul tavolo. «Non si guardano. Si pesano in mano. La più pesante ha più succo. Sabato, le scegli tu.»\n\nVentitré minuti e cinquanta secondi per dire «vieni con me».\n\nLe arance durano poco. La sua voce che ti insegna a sceglierle, quella, tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma pick her oranges one by one too?\n\nGrandma sends you a voice note: she's been to the market and got you some oranges. Then over eight minutes of a paper bag and oranges being set down on the table. \"You don't look at them. You weigh them in your hand. The heaviest one has the most juice. On Saturday, you pick them.\"\n\nTwenty-three minutes and fifty seconds to say \"come with me\".\n\nOranges don't last long. Her voice teaching you how to pick them is the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #inverno",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento14",
+     "file": "stories/daily/1214_2030_avvento14.jpg",
+     "nota": "quattordicesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «14 DICEMBRE», «Qual è la cosa più buffa successa a una cena di Natale?» (tre righe da 842, 697 e 393 px, con «di Natale?» legato), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi tredici oro tenue, il quattordicesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1214.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-12 (due giorni di scorta, campagna «Per chi verrà»; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 14/12 esce prima l'arretrato più vecchio della nonna (128) con questo cartello e il 142 slitta)"
   }
  ]
 }
