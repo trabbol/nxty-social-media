@@ -4146,6 +4146,40 @@
     }
    ],
    "preparato": "2026-12-12 (due giorni di scorta, campagna «Per chi verrà»; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 14/12 esce prima l'arretrato più vecchio della nonna (128) con questo cartello e il 142 slitta)"
+  },
+  {
+   "id": 143,
+   "data": "2026-12-15",
+   "giorno": "Martedì",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 9,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (chi ha scelto il tuo nome, che cosa portava fortuna, che cosa hai costruito con le tue mani, il lavoro di casa che ti toccava, che cosa facevi quando pioveva, com'ero il giorno che mi hai conosciuto), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto; l'ultima parla di chi la fa: com'era il giorno in cui chi risponde l'ha conosciuto; sottotitolo «Altre sei domande. Da fare con calma.»; testi anche nel documento della campagna, rev 96, controllati prima con tmp/controllo_domande_143.py",
+   "slide": [
+    "posts/daily/caro_1215_143_s1.jpg",
+    "posts/daily/caro_1215_143_s2.jpg",
+    "posts/daily/caro_1215_143_s3.jpg",
+    "posts/daily/caro_1215_143_s4.jpg",
+    "posts/daily/caro_1215_143_s5.jpg",
+    "posts/daily/caro_1215_143_s6.jpg",
+    "posts/daily/caro_1215_143_s7.jpg",
+    "posts/daily/caro_1215_143_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 9 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1215.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. Da fare con calma.\n\nChi ha scelto il loro nome, e se c'era un altro nome in ballo. Che cosa portava fortuna, e se funzionava davvero. Che cosa hanno costruito con le loro mani, e chi li ha aiutati. Il lavoro di casa che toccava a loro, e se lo facevano volentieri. Che cosa facevano quando pioveva, e dove si mettevano. E l'ultima, su di te: «Com'ero, il giorno che mi hai conosciuto?». Poi: chi mi teneva in braccio?\n\nScegline una per questi giorni, con il telefono sul tavolo, se sono d'accordo. Non avere fretta: le risposte migliori arrivano dopo una pausa. E tieni la loro voce per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. Take your time with them.\n\nWho chose their name, and whether another name was in the running. What brought good luck, and whether it really worked. What they built with their own hands, and who helped them. The household chore that was theirs, and whether they liked doing it. What they did when it rained, and where they used to sit. And the last one, about you: \"What was I like the day you met me?\". Then: who was holding me?\n\nPick one for these days, with your phone on the table, if they're happy with it. Don't rush: the best answers come after a pause. And keep their voice for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento15",
+     "file": "stories/daily/1215_2030_avvento15.jpg",
+     "nota": "quindicesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «15 DICEMBRE», «Qual è la canzone di Natale che cantavate?» (tre righe da 648, 303 e 581 px, con «di Natale» e «che cantavate?» legati), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi quattordici oro tenue, il quindicesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1215.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-13 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 96; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 15/12 esce prima il 129 con questo cartello e il 143 slitta al 29/12)"
   }
  ]
 }
