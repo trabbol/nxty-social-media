@@ -4180,6 +4180,33 @@
     }
    ],
    "preparato": "2026-12-13 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 96; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 15/12 esce prima il 129 con questo cartello e il 143 slitta al 29/12)"
+  },
+  {
+   "id": 144,
+   "data": "2026-12-16",
+   "giorno": "Mercoledì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 24,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: è arrivato il calendario nuovo e ci ricopia i compleanni da quello vecchio; si sentono la penna a scatto che scrive e le pagine girate; anche quelli che non chiamano mai; il tuo lo scrive in rosso, come le domeniche; il prossimo lo ricopi tu e lei ti detta: ti passa il calendario dei compleanni di famiglia; chiusura «sei la mia domenica»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1216_144.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1216.py): tema della serie + la scrittura (lo scatto della penna, il primo nome scritto sul calendario, la data, la penna che si alza, la pagina girata, il nome dopo, la seconda pagina, lo scatto della penna rossa, il nome in rosso, la penna posata sul tavolo), pad abbassato",
+   "caption": "Anche tua nonna ricopia i compleanni sul calendario nuovo?\n\nLa nonna ti manda un vocale: è arrivato il calendario nuovo e ci sta ricopiando i compleanni. Poi più di otto minuti di penna sulla carta e di pagine girate. «Anche quelli che non chiamano mai. Il tuo lo scrivo in rosso. Come le domeniche. Il prossimo lo ricopi tu. Io ti detto.»\n\nVentiquattro minuti e cinquantadue secondi per dire «sei la mia domenica».\n\nLe date restano scritte sul calendario. La sua voce che te le detta, quella, tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma copy the birthdays into the new calendar too?\n\nGrandma sends you a voice note: the new calendar has arrived and she's copying the birthdays into it. Then over eight minutes of a pen on paper and pages being turned. \"Even the ones who never call. Yours I write in red. Like Sundays. Next year, you copy them. I'll read them out to you.\"\n\nTwenty-four minutes and fifty-two seconds to say \"you're my Sunday\".\n\nThe dates stay written on the calendar. Her voice reading them out to you is the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #compleanni",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento16",
+     "file": "stories/daily/1216_2030_avvento16.jpg",
+     "nota": "sedicesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «16 DICEMBRE», «Dove ti sedevi, al pranzo di Natale, quando avevi dieci anni?» (quattro righe da 556, 648, 463 e 416 px, con «al pranzo di Natale,», «quando avevi» e «dieci anni?» legati), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi quindici oro tenue, il sedicesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1216.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-14 (due giorni di scorta, campagna «Per chi verrà»; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 16/12 esce prima l'arretrato della nonna (130) con questo cartello e il 144 slitta)"
   }
  ]
 }
