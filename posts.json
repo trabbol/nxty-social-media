@@ -4207,6 +4207,33 @@
     }
    ],
    "preparato": "2026-12-14 (due giorni di scorta, campagna «Per chi verrà»; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 16/12 esce prima l'arretrato della nonna (130) con questo cartello e il 144 slitta)"
+  },
+  {
+   "id": 145,
+   "data": "2026-12-17",
+   "giorno": "Giovedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": 16,
+   "tema": "direttiva 43 - campagna «Per chi verrà» (a dicembre ci si avvicina al Natale, senza presepe e senza i temi dei cartelli dell'Avvento: qui il primo volo in aereo): Giovanna, 34 anni, registra per il figlio Filippo, 5 anni, che oggi, 17 dicembre, ha volato per la prima volta, tre ore sopra le nuvole (chiedeva se sono morbide), e lei gli ha detto di sì; quarantasette anni dopo Filippo, 52 anni, le risponde che oggi suo figlio ha volato per la prima volta e le ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 100-102 del 15/12); riga «Una storia immaginata»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1217_145.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1217.py: pad in Re che passa a Sol, i tic del contatore per i 47 anni, diradati a non meno di 14 ms (38 su 47, distanza minima 14,6 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie: l'aereo in volo, il rombo dei motori e il din delle cinture sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2073.\n\nGiovanna ha 34 anni e oggi, 17 dicembre, suo figlio Filippo, 5 anni, ha volato per la prima volta. Tre ore sopra le nuvole. Chiedeva se sono morbide. Lei gli registra un messaggio: gli ha detto di sì.\n\nQuarantasette anni dopo Filippo le risponde: oggi suo figlio ha volato per la prima volta, tre ore sopra le nuvole, chiedeva se sono morbide, e adesso è lui che dice di sì.\n\nCerte risposte passano solo a voce. NXTY è fatta per tenerla, per chi verrà.\n\nUna storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2073.\n\nGiovanna is 34, and today, December 17th, her son Filippo, who is 5, flew for the first time. Three hours above the clouds. He asked if they were soft. She records a message for him: she told him yes.\n\nForty-seven years later Filippo answers her: today his son flew for the first time, three hours above the clouds, he asked if they were soft, and now Filippo is the one saying yes.\n\nSome answers are only passed down by voice. NXTY is made to keep it, for those who will come.\n\nAn imagined story.\n\n#NXTY #NextToYou #PersoneCare #mamma #primovolo",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento17",
+     "file": "stories/daily/1217_2030_avvento17.jpg",
+     "nota": "diciassettesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «17 DICEMBRE», «Chi era il parente più simpatico che arrivava per le feste?» (quattro righe da 625, 466, 416 e 474 px, con «più simpatico», «che arrivava» e «per le feste?» legati), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi sedici oro tenue, il diciassettesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1217.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-15 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 100-102; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 17/12 esce prima il 131 con questo cartello e il 145 slitta)"
   }
  ]
 }
