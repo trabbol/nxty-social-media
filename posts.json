@@ -4234,6 +4234,33 @@
     }
    ],
    "preparato": "2026-12-15 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 100-102; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 17/12 esce prima il 131 con questo cartello e il 145 slitta)"
+  },
+  {
+   "id": 146,
+   "data": "2026-12-18",
+   "giorno": "Venerdì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": 17,
+   "tema": "direttiva 43 - campagna «Per chi verrà» (a dicembre ci si avvicina al Natale, senza presepe e senza i temi dei cartelli dell'Avvento: qui la prima torta): Roberto, 37 anni, registra per il figlio Tobia, 5 anni, che oggi, 18 dicembre, ha inventato la sua prima torta, con il sale invece dello zucchero (per lui era buonissima), e lui ha chiesto il bis; quarantaquattro anni dopo Tobia, 49 anni, gli risponde che oggi sua figlia ha inventato la sua prima torta e gli ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 103 del 16/12); riga «Una storia immaginata»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1218_146.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1218.py: pad in Re che passa a Sol, i tic del contatore per i 44 anni, diradati a non meno di 14 ms (37 su 44, distanza minima 14,1 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie: il trillo del contaminuti a molla sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2070.\n\nRoberto ha 37 anni e oggi, 18 dicembre, suo figlio Tobia, 5 anni, ha inventato la sua prima torta. Il sale invece dello zucchero. Per lui era buonissima. Lui gli registra un messaggio: ha chiesto il bis.\n\nQuarantaquattro anni dopo Tobia gli risponde: oggi sua figlia ha inventato la sua prima torta, il sale invece dello zucchero, per lei era buonissima, e adesso è lui che chiede il bis.\n\nCerti bis si chiedono per amore. E si tramandano a voce. NXTY è fatta per tenerla, per chi verrà.\n\nUna storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2070.\n\nRoberto is 37, and today, December 18th, his son Tobia, who is 5, invented his first cake. Salt instead of sugar. To him it was delicious. He records a message for him: he asked for seconds.\n\nForty-four years later Tobia answers him: today his daughter invented her first cake, salt instead of sugar, to her it was delicious, and now Tobia is the one asking for seconds.\n\nSome seconds are asked for out of love. And they are passed down by voice. NXTY is made to keep it, for those who will come.\n\nAn imagined story.\n\n#NXTY #NextToYou #PersoneCare #papà #primatorta",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento18",
+     "file": "stories/daily/1218_2030_avvento18.jpg",
+     "nota": "diciottesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «18 DICEMBRE», «Qual è il vestito della festa che ricordi di più?» (tre righe da 575, 359 e 656 px, con «della festa» e «che ricordi di più?» legati), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi diciassette oro tenue, il diciottesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1218.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-16 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 103; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 18/12 esce prima il 132 con questo cartello e il 146 slitta)"
   }
  ]
 }
