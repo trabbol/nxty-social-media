@@ -4261,6 +4261,40 @@
     }
    ],
    "preparato": "2026-12-16 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 103; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 18/12 esce prima il 132 con questo cartello e il 146 slitta)"
+  },
+  {
+   "id": 147,
+   "data": "2026-12-19",
+   "giorno": "Sabato",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 10,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (con chi litigavi di più, che lavoro facevano i tuoi genitori, quale promessa hai mantenuto, se avevate un orto, di che cosa avevi paura alla mia età, che cosa ti chiedevo sempre quando venivo da te), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto; l'ultima parla di chi la fa: che cosa chiedeva sempre quando andava dai nonni; sottotitolo «Altre sei domande. Qualcuna fa ridere.»; testi anche nel documento della campagna, rev 104, controllati prima con tmp/controllo_domande_147.py",
+   "slide": [
+    "posts/daily/caro_1219_147_s1.jpg",
+    "posts/daily/caro_1219_147_s2.jpg",
+    "posts/daily/caro_1219_147_s3.jpg",
+    "posts/daily/caro_1219_147_s4.jpg",
+    "posts/daily/caro_1219_147_s5.jpg",
+    "posts/daily/caro_1219_147_s6.jpg",
+    "posts/daily/caro_1219_147_s7.jpg",
+    "posts/daily/caro_1219_147_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 10 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1219.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. Qualcuna fa ridere.\n\nCon chi litigavano di più, e chi faceva pace per primo. Che lavoro facevano i loro genitori, e se li portavano con loro. Una promessa che hanno mantenuto, e a chi l'avevano fatta. Se avevano un orto, e che cosa ci cresceva. Di che cosa avevano paura alla tua età, e come gli è passata. E l'ultima, su di te: «Che cosa ti chiedevo sempre, quando venivo da te?». Poi: e tu, cosa mi rispondevi?\n\nScegline una per questo fine settimana, con il telefono sul tavolo, se sono d'accordo. Ridete pure: anche le risate restano nella voce. E tieni la loro voce per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. Some of them will make you laugh.\n\nWho they argued with the most, and who made peace first. What their parents did for a living, and whether they took them along. A promise they kept, and who they had made it to. Whether they had a vegetable garden, and what grew in it. What they were afraid of at your age, and how they got over it. And the last one, about you: \"What did I always ask you when I came to see you?\". Then: and what did you tell me?\n\nPick one for this weekend, with your phone on the table, if they're happy with it. Go ahead and laugh: laughter stays in a voice too. And keep their voice for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento19",
+     "file": "stories/daily/1219_2030_avvento19.jpg",
+     "nota": "diciannovesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «19 DICEMBRE», «Qual è il regalo che non ti è piaciuto, e cosa hai detto?» (tre righe da 553, 708 e 634 px, con «che non ti è piaciuto,» e «e cosa hai detto?» legati), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi diciotto oro tenue, il diciannovesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1219.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-17 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 104; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 19/12 esce prima il 129 con questo cartello e il 147 slitta al 5/1)"
   }
  ]
 }
