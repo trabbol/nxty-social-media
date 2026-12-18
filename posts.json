@@ -4295,6 +4295,40 @@
     }
    ],
    "preparato": "2026-12-17 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 104; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 19/12 esce prima il 129 con questo cartello e il 147 slitta al 5/1)"
+  },
+  {
+   "id": 148,
+   "data": "2026-12-20",
+   "giorno": "Domenica",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "L'eredità che non si divide",
+   "episodio": 7,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: sei cose che i figli prendono intere dalla madre, al presente e con i genitori vivi, niente notaio (ep. 7, sottotitolo «Altre sei. Nessuno le ha scelte, le avete tutti.»; testi scritti prima nel documento della campagna, rev 105, e controllati con tmp/controllo_cose_148.py: gli occhi aperti prima della sveglia, le mani che parlano anche al buio, i biglietti attaccati al frigo, il pollice alzato in ogni foto, lo sbuffo e poi il sì, la carezza di passaggio; la didascalia chiude sul sì dopo lo sbuffo)",
+   "slide": [
+    "posts/daily/caro_1220_148_s1.jpg",
+    "posts/daily/caro_1220_148_s2.jpg",
+    "posts/daily/caro_1220_148_s3.jpg",
+    "posts/daily/caro_1220_148_s4.jpg",
+    "posts/daily/caro_1220_148_s5.jpg",
+    "posts/daily/caro_1220_148_s6.jpg",
+    "posts/daily/caro_1220_148_s7.jpg",
+    "posts/daily/caro_1220_148_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina scura con occhiello EPISODIO 7 e la riga della quota, 6 cose su crema con «QUOTA ··· a ciascuno dei figli, per intero.», chiusura notte con logo)",
+   "modello": "tools/caro_1220.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Nessuno le ha scelte, eppure le avete tutti.\n\nUno di voi apre gli occhi un minuto prima della sveglia. Un altro, quando racconta, parla con le mani, anche al buio. In ogni foto di famiglia spunta almeno un pollice alzato. E se qualcuno chiede un favore, prima arriva lo sbuffo, poi il sì.\n\nLe avete prese da lei, intere. Non c'è niente da dividere. La sua voce, quella del sì dopo lo sbuffo, tenetela da parte per chi verrà. NXTY è fatta per questo.\n\n🌍 EN\n\nNobody chose them, and yet you all have them.\n\nOne of you opens their eyes a minute before the alarm. Another one talks with their hands, even in the dark. Every family photo has at least one thumbs-up in it. And when someone asks for a favour, first comes the huff, then the yes.\n\nYou took them from her, whole. There's nothing to split. Her voice, the one that says yes after the huff, is worth keeping for those who will come. That's what NXTY is for.\n\n#NXTY #NextToYou #PersoneCare #fratelli #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento20",
+     "file": "stories/daily/1220_2030_avvento20.jpg",
+     "nota": "ventesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «20 DICEMBRE», «Come passavate la notte della vigilia, aspettando la mezzanotte?» (quattro righe da 628, 677, 405 e 571 px, con «la notte», «della vigilia» e «la mezzanotte» legati, invece di 700, 605, 477 e 500 con «la» in fondo alla prima e alla terza riga), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi diciannove oro tenue, il ventesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1220.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-18 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 105; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; se il token torna prima del 20/12, per la regola degli arretrati il 20/12 esce il 134 con questo cartello e il 148 slitta al 3/1)"
   }
  ]
 }
