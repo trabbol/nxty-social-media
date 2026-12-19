@@ -4329,6 +4329,33 @@
     }
    ],
    "preparato": "2026-12-18 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 105; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; se il token torna prima del 20/12, per la regola degli arretrati il 20/12 esce il 134 con questo cartello e il 148 slitta al 3/1)"
+  },
+  {
+   "id": 149,
+   "data": "2026-12-21",
+   "giorno": "Lunedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 25,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: ti insegna a fare la treccia sui suoi capelli, che sono ancora lunghi; si sentono le forcine posate nel piattino e i capelli sciolti; tre ciocche, quella di fuori va in mezzo; non si tira, si stringe piano; e domani si siede lei: ti passa la treccia; chiusura «stammi vicino»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1221_149.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1221.py): tema della serie + la treccia (la mano che cerca la prima forcina, tre forcine posate nel piattino di ceramica, i capelli che si sciolgono, le dita che dividono le ciocche, tre ciocche che si incrociano, l'elastico che chiude la treccia, la mano che lascia), pad abbassato",
+   "caption": "Anche tua nonna ti insegna la treccia sui suoi capelli?\n\nLa nonna ti manda un vocale: ti insegna a fare la treccia, sui suoi capelli, che sono ancora lunghi. Poi quasi nove minuti di forcine posate nel piattino e di capelli sciolti. «Tre ciocche. Quella di fuori va in mezzo. Non tirare. Si stringe piano. Domani mi siedo io.»\n\nVenticinque minuti e cinquantasei secondi per dire «stammi vicino».\n\nLa treccia, prima o poi, la impari. La sua voce che te la insegna, quella, tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma teach you to braid, on her own hair?\n\nGrandma sends you a voice note: she's teaching you to braid, on her own hair, which is still long. Then almost nine minutes of hairpins dropped in a saucer and hair let down. \"Three strands. The outside one goes in the middle. Don't pull. You tighten it gently. Tomorrow, I'm the one sitting down.\"\n\nTwenty-five minutes and fifty-six seconds to say \"stay close to me\".\n\nSooner or later, you learn to braid. Her voice teaching you is the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #treccia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento21",
+     "file": "stories/daily/1221_2030_avvento21.jpg",
+     "nota": "ventunesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «21 DICEMBRE», «Qual è la cosa che a Natale c'è sempre, a casa vostra?» (tre righe da 521, 837 e 538 px, con «la cosa», «che a Natale», «c'è sempre,» e «a casa vostra?» legati, invece di 716, 870 e 310 con «a» in fondo alla prima riga e «vostra?» da sola), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi venti oro tenue, il ventunesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1221.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-19 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 106; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 21/12, per la regola degli arretrati il 21/12 esce prima l'arretrato della nonna (128) con questo cartello e il 149 slitta al 13/1)"
   }
  ]
 }
