@@ -4356,6 +4356,40 @@
     }
    ],
    "preparato": "2026-12-19 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 106; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 21/12, per la regola degli arretrati il 21/12 esce prima l'arretrato della nonna (128) con questo cartello e il 149 slitta al 13/1)"
+  },
+  {
+   "id": 150,
+   "data": "2026-12-22",
+   "giorno": "Martedì",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 11,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (cosa non potevi fare a sedici anni, quale invenzione ti ha cambiato la vita, per cosa hai rotto il salvadanaio, che cosa ti faceva sentire grande, qual è la tua ultima pazzia, quale mio disegno hai tenuto), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto; l'ultima parla di chi la fa: quale suo disegno hanno tenuto i nonni, e perché proprio quello; sottotitolo «Altre sei domande. E poi lasciali raccontare.»; testi anche nel documento della campagna, rev 107, controllati prima con tmp/controllo_domande_150.py",
+   "slide": [
+    "posts/daily/caro_1222_150_s1.jpg",
+    "posts/daily/caro_1222_150_s2.jpg",
+    "posts/daily/caro_1222_150_s3.jpg",
+    "posts/daily/caro_1222_150_s4.jpg",
+    "posts/daily/caro_1222_150_s5.jpg",
+    "posts/daily/caro_1222_150_s6.jpg",
+    "posts/daily/caro_1222_150_s7.jpg",
+    "posts/daily/caro_1222_150_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 11 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1222.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. E poi lasciali raccontare.\n\nChe cosa non potevano fare a sedici anni, e se lo facevano lo stesso. Quale invenzione gli ha cambiato la vita, e che cosa si usava prima. Per cosa hanno rotto il salvadanaio, e se ne è valsa la pena. Che cosa li faceva sentire grandi, e che cosa adesso li fa sentire giovani. La loro ultima pazzia, e la prossima. E l'ultima, su di te: «Quale mio disegno hai tenuto?». Poi: perché proprio quello?\n\nScegline una per il prossimo pranzo, con il telefono sul tavolo, se sono d'accordo. Poi non interrompere: le storie arrivano da sole. E tieni la loro voce per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. And then let them tell their stories.\n\nWhat they weren't allowed to do at sixteen, and whether they did it anyway. Which invention changed their life, and what they used before it. What they broke their piggy bank for, and whether it was worth it. What made them feel grown up, and what makes them feel young now. The last crazy thing they did, and the next one. And the last one, about you: \"Which of my drawings did you keep?\". Then: why that one?\n\nPick one for your next family lunch, with your phone on the table, if they're happy with it. Then don't interrupt: the stories come out on their own. And keep their voice for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento22",
+     "file": "stories/daily/1222_2030_avvento22.jpg",
+     "nota": "ventiduesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «22 DICEMBRE», «Dove si andava, il giorno di Santo Stefano?» (due righe da 872 e 662 px, con «il giorno» e «di Santo Stefano?» legati: legando di più la seconda riga usciva dagli 880 px, o restava «il» o «di» in fondo alla riga), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi ventuno oro tenue, il ventiduesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1222.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-20 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 107; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 22/12 esce prima il 129 con questo cartello e il 150 slitta al 16/1)"
   }
  ]
 }
