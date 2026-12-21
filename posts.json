@@ -4390,6 +4390,33 @@
     }
    ],
    "preparato": "2026-12-20 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 107; PC collegato alla regia; token Meta non rinnovato: se torna, per la regola degli arretrati il 22/12 esce prima il 129 con questo cartello e il 150 slitta al 16/1)"
+  },
+  {
+   "id": 151,
+   "data": "2026-12-23",
+   "giorno": "Mercoledì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 26,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: ha trovato in soffitta le cassette del registratore con la tua voce di quando avevi tre anni; si sentono la matita che riavvolge la cassetta e lo scatto del registratore; si riavvolge con la matita, così non si rovina; sulla cassetta conti fino a venti e salti il sette; le cassette sono tue, e anche la matita: ti passa le cassette e il trucco per riavvolgerle; chiusura «chiamami più spesso»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1223_151.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1223.py): tema della serie + la cassetta (la matita infilata nella bobina, cinque giri di matita che riavvolgono il nastro, la matita sfilata, la cassetta che entra nel registratore, lo sportellino, lo scatto del tasto, il nastro che parte e si posa), pad abbassato",
+   "caption": "Anche tua nonna ha ancora le cassette con la tua voce di quando avevi tre anni?\n\nLa nonna ti manda un vocale: ha trovato in soffitta le cassette del registratore, e ci sei tu. Poi più di nove minuti di matita che riavvolge il nastro e dello scatto del registratore. «Si riavvolge con la matita. Così non si rovina. Conti fino a venti. Salti il sette. Le cassette sono tue. Anche la matita.»\n\nVentisei minuti e cinquantotto secondi per dire «chiamami più spesso».\n\nLe cassette, prima o poi, le ritrovi. La sua voce che ti insegna a riavvolgerle, quella, tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma still have the tapes with your voice from when you were three?\n\nGrandma sends you a voice note: she found the cassette tapes in the attic, and you're on them. Then more than nine minutes of a pencil rewinding the tape and the click of the tape recorder. \"You rewind it with a pencil. That way it doesn't get ruined. You count to twenty. You skip seven. The tapes are yours. The pencil too.\"\n\nTwenty-six minutes and fifty-eight seconds to say \"call me more often\".\n\nSooner or later, you find the tapes. Her voice teaching you to rewind them is the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #audiocassette",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento23",
+     "file": "stories/daily/1223_2030_avvento23.jpg",
+     "nota": "ventitreesimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del reel): finestrella oro con «23 DICEMBRE», «Quale tradizione di Natale ti piacerebbe rifare insieme?» (tre righe da 619, 778 e 554 px, con «di Natale», «ti piacerebbe» e «rifare insieme?» legati, invece di 697, 700 e 554 con «di» in fondo alla prima riga), «Da fare a tavola, stasera.», i 24 pallini del calendario (i primi ventidue oro tenue, il ventitreesimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1223.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-21 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 108; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 23/12, per la regola degli arretrati il 23/12 esce prima l'arretrato della nonna (130) con questo cartello e il 151 slitta al 18/1)"
   }
  ]
 }
