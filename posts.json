@@ -4417,6 +4417,40 @@
     }
    ],
    "preparato": "2026-12-21 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 108; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 23/12, per la regola degli arretrati il 23/12 esce prima l'arretrato della nonna (130) con questo cartello e il 151 slitta al 18/1)"
+  },
+  {
+   "id": 152,
+   "data": "2026-12-24",
+   "giorno": "Giovedì",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "La Vigilia",
+   "episodio": 1,
+   "tema": "direttiva 43 - campagna «Per chi verrà», speciale della Vigilia legato al 24/12: «Stasera fanne una», sei consigli per fare a tavola una domanda sola a chi ha più Vigilie di te e tenerne la risposta (scegline una sola; aspetta che nessuno abbia più fretta; chiedi prima se puoi registrare; il telefono a faccia in giù, registra lo stesso; non riempire le pause; alla fine basta un grazie); chiusura «Stasera la sua voce resta.» / «Buona Vigilia.»; nessuna funzione dell'app promessa: si registra con il telefono; testi nel documento della campagna, rev 91, blocco mnx4bym3tdr.34198, ricontrollati il 22/12 con tmp/controllo_vigilia_152.py",
+   "slide": [
+    "posts/daily/caro_1224_152_s1.jpg",
+    "posts/daily/caro_1224_152_s2.jpg",
+    "posts/daily/caro_1224_152_s3.jpg",
+    "posts/daily/caro_1224_152_s4.jpg",
+    "posts/daily/caro_1224_152_s5.jpg",
+    "posts/daily/caro_1224_152_s6.jpg",
+    "posts/daily/caro_1224_152_s7.jpg",
+    "posts/daily/caro_1224_152_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su fondo scuro con occhiello LA VIGILIA, «Stasera fanne una.» e la fila dei sei numeri, 6 consigli su crema con il numero e la seconda parte in oro, chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1224.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Stasera fanne una. Una domanda sola, a tavola, a chi ha più Vigilie di te.\n\nSei consigli per la cena di stasera. Scegline una sola: una basta. Aspetta che nessuno abbia più fretta. Chiedi prima se puoi registrare. Il telefono a faccia in giù: registra lo stesso. Non riempire le pause, fanno parte della risposta. Alla fine, basta un grazie.\n\nStasera la sua voce resta. Buona Vigilia da NXTY.\n\n🌍 EN\n\nAsk one tonight. Just one question, at the table, to someone who has had more Christmas Eves than you.\n\nSix tips for tonight's dinner. Pick just one: one is enough. Wait until nobody is in a hurry anymore. Ask first if you can record. Phone face down: it still records. Don't fill the pauses, they're part of the answer. At the end, a thank you is all it takes.\n\nTonight, their voice stays. Merry Christmas Eve from NXTY.\n\n#NXTY #NextToYou #PersoneCare #Vigilia #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "avvento24",
+     "file": "stories/daily/1224_2030_avvento24.jpg",
+     "nota": "ventiquattresimo e ultimo cartello dell'«Avvento dei ricordi» (dal 1° al 24/12 la storia della sera è il cartello, al posto della storia del carosello): finestrella oro con «24 DICEMBRE», «Stasera, a tavola, fanne una. E, se è d'accordo, registra la risposta.» (quattro righe da 641, 360, 607 e 704 px, con «a tavola», «fanne una», «E, se è d'accordo» e «la risposta» legati, invece di 851, 769 e 704 con «fanne» in fondo alla prima riga e «una.» a capo), «Buona Vigilia.» al posto di «Da fare a tavola, stasera.» (che ripeteva la frase), i 24 pallini del calendario tutti accesi (i primi ventitré oro tenue, il ventiquattresimo pieno) e «Rispondi a questa storia», niente adesivi (batch_1224.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-22 (due giorni di scorta, campagna «Per chi verrà»; testi scritti nel documento l'11/12, rev 91, ricontrollati il 22/12 contro il documento alla rev 108; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; legato al 24/12, gli arretrati non lo spostano)"
   }
  ]
 }
