@@ -4451,6 +4451,33 @@
     }
    ],
    "preparato": "2026-12-22 (due giorni di scorta, campagna «Per chi verrà»; testi scritti nel documento l'11/12, rev 91, ricontrollati il 22/12 contro il documento alla rev 108; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; legato al 24/12, gli arretrati non lo spostano)"
+  },
+  {
+   "id": 153,
+   "data": "2026-12-25",
+   "giorno": "Venerdì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": "speciale di Natale",
+   "tema": "direttiva 43 - campagna «Per chi verrà», speciale di Natale legato al 25/12, «Tutti da te»: Teresa, 63 anni, registra per la figlia Chiara, 35 anni, che oggi, 25 dicembre, per la prima volta ha tutti a casa sua (undici a tavola, e il tavolo era da sei; «tutto sotto controllo», ha ripetuto Chiara), e lei non ha aperto il forno, neanche una volta; quarantadue anni dopo Chiara, 77 anni, le risponde che oggi per la prima volta erano tutti da sua figlia e le ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 93, blocco mnx4bym3tdr.36115), ricontrollati il 23/12 con tmp/controllo_pcv_153.py; riga «Una storia immaginata»; al posto del numero dell'episodio la riga «SPECIALE DI NATALE»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1225_153.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1225.py: pad in Re che passa a Sol, i tic del contatore per i 42 anni, diradati a non meno di 14 ms (36 su 42, distanza minima 14,3 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie, tenuto per questo speciale: il brindisi, undici bicchieri che si toccano, sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2068.\n\nTeresa ha 63 anni e oggi, 25 dicembre, per la prima volta sono tutti da sua figlia Chiara, 35 anni. Undici a tavola, e il tavolo è da sei. Chiara ripete che è tutto sotto controllo. Teresa le registra un messaggio: non ha aperto il forno. Neanche una volta.\n\nQuarantadue anni dopo Chiara le risponde: oggi per la prima volta erano tutti da sua figlia. Undici a tavola, il tavolo da sei, tutto sotto controllo. E adesso è lei che non apre il forno.\n\nIl primo Natale a casa tua lo riconosci così: tua madre che non apre il forno. Certe cose si tramandano solo a voce. NXTY è fatta per tenerla, per chi verrà.\n\nBuon Natale. Una storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2068.\n\nTeresa is 63, and today, December 25th, for the first time everyone is at her daughter Chiara's, who is 35. Eleven at the table, and the table seats six. Chiara keeps saying everything is under control. Teresa records a message for her: she didn't open the oven. Not even once.\n\nForty-two years later Chiara answers her: today, for the first time, everyone was at her daughter's. Eleven at the table, a table for six, everything under control. And now she is the one who doesn't open the oven.\n\nYou know it's your first Christmas at your place when your mother doesn't open the oven. Some things are only passed down by voice. NXTY is made to keep it, for those who will come.\n\nMerry Christmas. An imagined story.\n\n#NXTY #NextToYou #PersoneCare #Natale #mamma",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "tuttidate",
+     "file": "stories/daily/1225_2030_tuttidate.jpg",
+     "nota": "amplifica scura con il fotogramma a 12,8 s (le due schede complete), occhiello «Per chi verrà · Speciale di Natale» e la domanda della serie «Tu cosa lasceresti a chi non è ancora nato?» con «Rispondi a questa storia», niente adesivi; dopo il 24/12 non ci sono più cartelli dell'Avvento: torna la storia della serie, come negli ep. 1-3 (batch_1225.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-23 (due giorni di scorta, campagna «Per chi verrà»; testi scritti nel documento il 12/12, rev 93, ricontrollati il 23/12 contro il documento alla rev 108; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; legato al 25/12, gli arretrati non lo spostano)"
   }
  ]
 }
