@@ -4478,6 +4478,40 @@
     }
    ],
    "preparato": "2026-12-23 (due giorni di scorta, campagna «Per chi verrà»; testi scritti nel documento il 12/12, rev 93, ricontrollati il 23/12 contro il documento alla rev 108; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; legato al 25/12, gli arretrati non lo spostano)"
+  },
+  {
+   "id": 154,
+   "data": "2026-12-26",
+   "giorno": "Sabato",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le frasi che giuravi di non dire",
+   "episodio": 11,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: le frasi dei genitori come prima eredità, che adesso dici tu (ep. 11, il secondo dei sabati alterni di dicembre, il prossimo il 9/1; sottotitolo «Altre sei. Quelle che ti hanno cresciuto.»: Scrivimi quando arrivi / Finché stai sotto il mio tetto, decido io / Dimmi con chi vai e ti dirò chi sei / Studia, che è il tuo lavoro / Hai preso tutto da tuo padre / Telefona alla nonna, che le fa piacere, firmata da mamma e papà; testi scritti prima nel documento della campagna, rev 109, e controllati con tmp/controllo_giuravi_154.py; niente temi di Natale né dei cartelli); chiusura fissa della serie sulla voce da tenere",
+   "slide": [
+    "posts/daily/caro_1226_154_s1.jpg",
+    "posts/daily/caro_1226_154_s2.jpg",
+    "posts/daily/caro_1226_154_s3.jpg",
+    "posts/daily/caro_1226_154_s4.jpg",
+    "posts/daily/caro_1226_154_s5.jpg",
+    "posts/daily/caro_1226_154_s6.jpg",
+    "posts/daily/caro_1226_154_s7.jpg",
+    "posts/daily/caro_1226_154_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina notte con occhiello EPISODIO 11, 6 frasi su crema, chiusura notte con logo)",
+   "modello": "tools/caro_1226.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Quelle che ti hanno cresciuto, adesso le dici tu.\n\nTuo figlio esce con gli amici e, prima che si chiuda la porta, ti scappa: «scrivimi quando arrivi». Te lo diceva tua madre, ogni sera, dal corridoio. E tu, a sedici anni, alzavi gli occhi al cielo e giuravi che non l'avresti mai detta.\n\nAdesso quel messaggio lo aspetti tu. La voce con cui te lo diceva, invece, va tenuta da parte, per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nThe ones that raised you, now you say them yourself.\n\nYour kid goes out with friends and, before the door closes, it slips out: \"text me when you get there\". Your mother used to say it every night, from the hallway. And at sixteen you rolled your eyes and swore you'd never say it.\n\nNow you're the one waiting for that message. The voice she said it in is worth keeping, for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #genitori #mamma",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "tetto",
+     "file": "stories/daily/1226_2030_tetto.jpg",
+     "nota": "amplifica scura con la copertina del carosello, «Altre sei frasi. Di chi è la voce che ti torna in mente?» e «Rispondi a questa storia», niente adesivi; finiti i cartelli dell'Avvento torna la storia della serie (batch_1226.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-24 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 109; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 26/12 esce il 140 e questo slitta al 9/1)"
   }
  ]
 }
