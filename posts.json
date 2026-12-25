@@ -4512,6 +4512,40 @@
     }
    ],
    "preparato": "2026-12-24 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 109; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 26/12 esce il 140 e questo slitta al 9/1)"
+  },
+  {
+   "id": 155,
+   "data": "2026-12-27",
+   "giorno": "Domenica",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "L'eredità che non si divide",
+   "episodio": 8,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: sei cose che i figli prendono intere dalla madre, al presente e con i genitori vivi, niente notaio (ep. 8, sottotitolo «Altre sei. Nessun fratello è rimasto senza.»; testi scritti prima nel documento della campagna, rev 110, e controllati con tmp/controllo_cose_155.py: il nodo al fazzoletto e poi chissà perché, le parole crociate fatte a penna, i compleanni di tutti a memoria, i panni stesi in ordine di colore, il cuscino sistemato a pugni, le chiacchiere con le piante; niente temi di Natale né dei cartelli; la didascalia chiude sulla sua voce che legge le definizioni del cruciverba)",
+   "slide": [
+    "posts/daily/caro_1227_155_s1.jpg",
+    "posts/daily/caro_1227_155_s2.jpg",
+    "posts/daily/caro_1227_155_s3.jpg",
+    "posts/daily/caro_1227_155_s4.jpg",
+    "posts/daily/caro_1227_155_s5.jpg",
+    "posts/daily/caro_1227_155_s6.jpg",
+    "posts/daily/caro_1227_155_s7.jpg",
+    "posts/daily/caro_1227_155_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina scura con occhiello EPISODIO 8 e la riga della quota, 6 cose su crema con «QUOTA ··· a ciascuno dei figli, per intero.», chiusura notte con logo)",
+   "modello": "tools/caro_1227.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Nessun fratello è rimasto senza.\n\nUno di voi fa le parole crociate solo a penna, senza cancellature. Un altro sa a memoria i compleanni di tutti, cugini compresi. C'è chi stende i panni in ordine di colore e chi, prima di dormire, sistema il cuscino a pugni. E sul balcone qualcuno chiacchiera con le piante.\n\nLe avete prese da lei, intere. Non c'è niente da dividere. La sua voce, quella che legge le definizioni del cruciverba, tenetela da parte per chi verrà. NXTY è fatta per questo.\n\n🌍 EN\n\nNo sibling went without.\n\nOne of you only does crosswords in pen, no crossing out. Another knows everyone's birthday by heart, cousins included. Someone hangs the washing by colour, someone punches the pillow into shape before sleep. And out on the balcony, somebody chats with the plants.\n\nYou took them from her, whole. There's nothing to split. Her voice, the one that reads out the crossword clues, is worth keeping for those who will come. That's what NXTY is for.\n\n#NXTY #NextToYou #PersoneCare #fratelli #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "addosso",
+     "file": "stories/daily/1227_2030_addosso.jpg",
+     "nota": "amplifica scura con la copertina del carosello, «Quale di queste ti ritrovi addosso?» e «Rispondi a questa storia», niente adesivi; finiti i cartelli dell'Avvento torna la storia della serie (batch_1227.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-25 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 110; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 27/12 esce il 134 e questo slitta al 17/1)"
   }
  ]
 }
