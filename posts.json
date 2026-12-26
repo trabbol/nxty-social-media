@@ -4546,6 +4546,33 @@
     }
    ],
    "preparato": "2026-12-25 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 110; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 27/12 esce il 134 e questo slitta al 17/1)"
+  },
+  {
+   "id": 156,
+   "data": "2026-12-28",
+   "giorno": "Lunedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 27,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: sta facendo il pane grattato; si sentono il pane duro battuto sul tagliere e la grattugia che raspa; il pane non si butta, mai; ci vuole quello di tre giorni, perché quello di ieri si impasta; e se proprio lo butti, prima lo baci; domenica il pane lo porti tu, duro: ti passa la regola del pane e il trucco del pane di tre giorni; chiusura «ci tengo a te»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1228_156.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1228.py): tema della serie + il pane grattato (il pane duro battuto due volte sul tagliere, la mano che prende la grattugia, sette raspate, le briciole nel piatto, due colpetti della grattugia sul piatto e le ultime briciole), pad abbassato",
+   "caption": "Anche tua nonna, il pane, prima di buttarlo lo bacia?\n\nLa nonna ti manda un vocale: sta facendo il pane grattato. Poi più di dieci minuti di pane duro sul tagliere e di grattugia che raspa. «Il pane non si butta. Mai. Il pane di tre giorni. Quello di ieri si impasta. E se proprio lo butti, prima lo baci. Domenica il pane lo porti tu. Duro.»\n\nVentotto minuti e due secondi per dire «ci tengo a te».\n\nLa grattugia la trovi in qualsiasi negozio. La sua voce che ti spiega quale pane serve, no. Quella si tiene da parte. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma kiss the bread before she throws it away?\n\nGrandma sends you a voice note: she's making breadcrumbs. Then more than ten minutes of stale bread on the cutting board and a grater scraping away. \"You never throw bread away. Never. Three-day-old bread. Yesterday's just turns to paste. And if you really have to throw it out, you kiss it first. On Sunday, you bring the bread. Stale.\"\n\nTwenty-eight minutes and two seconds to say \"I care about you\".\n\nYou can buy a grater anywhere. Her voice telling you which bread to use, you can't. That's the part worth keeping. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #pane",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "grattugia",
+     "file": "stories/daily/1228_2030_grattugia.jpg",
+     "nota": "storia della serie (dopo il 24/12 niente cartelli): amplifica scura con il fotogramma a 8,6 s (trascrizione completa), la domanda nuova «E tu, il pane lo baci?» (scritta anche nel documento della campagna, rev 111) e «Rispondi a questa storia», niente adesivi (batch_1228.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-26 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 111; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 28/12, per la regola degli arretrati il 28/12 esce prima l'arretrato della nonna (128) e il 156 va in fondo alla coda della nonna (27/1, calcolato il 26/12 con tmp/arretrati_1226.py))"
   }
  ]
 }
