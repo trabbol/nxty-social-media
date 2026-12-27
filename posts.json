@@ -4573,6 +4573,40 @@
     }
    ],
    "preparato": "2026-12-26 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 111; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 28/12, per la regola degli arretrati il 28/12 esce prima l'arretrato della nonna (128) e il 156 va in fondo alla coda della nonna (27/1, calcolato il 26/12 con tmp/arretrati_1226.py))"
+  },
+  {
+   "id": 157,
+   "data": "2026-12-29",
+   "giorno": "Martedì",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 12,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (quante paia di scarpe avevi, qual è la tua figuraccia, hai mai suonato uno strumento, cosa hai vinto in vita tua, che cosa ti riempie di orgoglio, qual è il nostro ricordo più bello), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto, senza i temi di Natale e di Capodanno; l'ultima parla di chi la fa: il ricordo più bello insieme, e se i nonni lo ricordano allo stesso modo; sottotitolo «Altre sei domande. Poi la settima la fanno loro.»; testi anche nel documento della campagna, rev 112, controllati prima con tmp/controllo_domande_157.py",
+   "slide": [
+    "posts/daily/caro_1229_157_s1.jpg",
+    "posts/daily/caro_1229_157_s2.jpg",
+    "posts/daily/caro_1229_157_s3.jpg",
+    "posts/daily/caro_1229_157_s4.jpg",
+    "posts/daily/caro_1229_157_s5.jpg",
+    "posts/daily/caro_1229_157_s6.jpg",
+    "posts/daily/caro_1229_157_s7.jpg",
+    "posts/daily/caro_1229_157_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 12 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_1229.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. Poi la settima la fanno loro.\n\nQuante paia di scarpe avevano, e quanto duravano. La loro figuraccia, e chi in famiglia la racconta meglio. Se hanno mai suonato uno strumento, e se te lo fanno sentire. Che cosa hanno vinto, in vita loro, e dov'è il premio. Che cosa li riempie di orgoglio, e se gliel'hanno mai detto. E l'ultima, su voi due: «Qual è il nostro ricordo più bello?». Poi: lo ricordi come me?\n\nScegline una per la prossima volta che li vedi, con il telefono sul tavolo, se sono d'accordo. Se a un certo punto la domanda te la fanno loro, rispondi: vuol dire che sta andando bene. E tieni la loro voce per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. Then they get to ask the seventh.\n\nHow many pairs of shoes they had, and how long they lasted. Their most embarrassing moment, and who in the family tells it best. Whether they ever played an instrument, and whether they'll play it for you. What they've won in their life, and where the prize is now. What fills them with pride, and whether they've ever said so. And the last one, about the two of you: \"What's our best memory together?\". Then: do you remember it the way I do?\n\nPick one for the next time you see them, with your phone on the table, if they're happy with it. If at some point they turn the question back on you, answer it: that means it's going well. And keep their voice for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "scarpe",
+     "file": "stories/daily/1229_2030_scarpe.jpg",
+     "nota": "storia della serie (dopo il 24/12 niente cartelli): amplifica scura con la copertina del carosello incorniciata in 4:5, la domanda della serie scritta nel documento della campagna, «Altre sei domande per i nonni. Quale fai per prima?», e «Rispondi a questa storia con il numero», niente adesivi (batch_1229.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-27 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 112; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 29/12 esce prima il 129 e questo va in fondo alla coda delle domande (26/1, calcolato il 27/12 con tmp/arretrati_1227.py))"
   }
  ]
 }
