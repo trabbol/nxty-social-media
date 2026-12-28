@@ -4607,6 +4607,33 @@
     }
    ],
    "preparato": "2026-12-27 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 112; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 29/12 esce prima il 129 e questo va in fondo alla coda delle domande (26/1, calcolato il 27/12 con tmp/arretrati_1227.py))"
+  },
+  {
+   "id": 158,
+   "data": "2026-12-30",
+   "giorno": "Mercoledì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 28,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: ti ha affilato i coltelli, perché i tuoi non tagliavano più niente; si sentono la tazza capovolta e il coltello che passa sul fondo; basta il fondo di una tazza, la parte ruvida; sette volte per parte, senza premere; e il prossimo lo affili tu, lei guarda: ti passa il trucco del fondo della tazza e il modo; chiusura «sei capace»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1230_158.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_1230.py): tema della serie + il coltello affilato sulla tazza (la tazza capovolta sul piano, la mano che prende il coltello, quattro passate per parte sul fondo ruvido con il coltello girato in mezzo, il foglio preso e tagliato netto per la prova, il coltello posato e le due metà del foglio che si posano), pad abbassato",
+   "caption": "Anche tua nonna affila i coltelli sul fondo di una tazza?\n\nLa nonna ti manda un vocale: ti ha affilato i coltelli, perché i tuoi non tagliavano più niente. Poi più di dieci minuti di coltello che passa sul fondo della tazza capovolta. «Basta il fondo di una tazza. La parte ruvida. Sette volte per parte. Senza premere. Il prossimo lo affili tu. Io guardo.»\n\nVentinove minuti e quattordici secondi per dire «sei capace».\n\nIl trucco della tazza adesso lo conosci anche tu. La sua voce che te lo spiega, sette volte per parte, ce l'ha solo lei. Tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma sharpen knives on the bottom of a mug?\n\nGrandma sends you a voice note: she's sharpened your knives, because yours couldn't cut anything anymore. Then more than ten minutes of a knife running across the bottom of an upturned mug. \"All you need is the bottom of a mug. The rough part. Seven times on each side. Don't press. You do the next one. I'll watch.\"\n\nTwenty-nine minutes and fourteen seconds to say \"you're capable\".\n\nNow you know the mug trick too. Her voice explaining it, seven times on each side, only she has. Keep it. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #trucchidicasa",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "tazza",
+     "file": "stories/daily/1230_2030_tazza.jpg",
+     "nota": "storia della serie (dopo il 24/12 niente cartelli): amplifica scura con il fotogramma a 8,6 s (trascrizione completa), la domanda nuova «E tu, lo conoscevi il trucco della tazza?» (su due righe; scritta anche nel documento della campagna, rev 113) e «Rispondi a questa storia», niente adesivi (batch_1230.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-28 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 113; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 30/12, per la regola degli arretrati il 30/12 esce prima un arretrato della nonna (il 130 se torna il 28/12, il 128 se torna il 29/12) e il 158 va in fondo alla coda della nonna (1/2 o 3/2, calcolato il 28/12 con tmp/arretrati_1228.py))"
   }
  ]
 }
