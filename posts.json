@@ -4634,6 +4634,33 @@
     }
    ],
    "preparato": "2026-12-28 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 113; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 30/12, per la regola degli arretrati il 30/12 esce prima un arretrato della nonna (il 130 se torna il 28/12, il 128 se torna il 29/12) e il 158 va in fondo alla coda della nonna (1/2 o 3/2, calcolato il 28/12 con tmp/arretrati_1228.py))"
+  },
+  {
+   "id": 159,
+   "data": "2026-12-31",
+   "giorno": "Giovedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": "speciale di Capodanno",
+   "tema": "direttiva 43 - campagna «Per chi verrà», speciale di Capodanno legato al 31/12, «Le tre e un quarto»: Laura, 46 anni, registra per la figlia Sara, 16 anni, che stanotte per la prima volta è uscita senza di loro (le due, avevano detto; è rientrata alle tre e un quarto), e lei ha spento la luce quando ha sentito la porta; quarantatré anni dopo Sara, 59 anni, le risponde che stanotte sua figlia è uscita per la prima volta senza di loro e le ripete le stesse parole: la risposta fa eco; testi scritti prima nel documento della campagna (rev 97, blocco mnx4bym3tdr.38139), ricontrollati il 29/12 con tmp/controllo_pcv_159.py; riga «Una storia immaginata»; al posto del numero dell'episodio la riga «SPECIALE DI CAPODANNO»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_1231_159.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_1231.py: pad in Re che passa a Sol, i tic del contatore per i 43 anni, diradati a non meno di 14 ms (37 su 43, distanza minima 14,2 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie, tenuto per questo speciale: i botti lontani, quattro botti di fuochi lontani attutiti dai vetri, sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2026. Ascoltato nel 2069.\n\nLaura ha 46 anni e stanotte, per la prima volta, sua figlia Sara, 16 anni, è uscita senza di loro. Le due, avevano detto. Sara è rientrata alle tre e un quarto. Laura le registra un messaggio: ha spento la luce quando ha sentito la porta.\n\nQuarantatré anni dopo Sara le risponde: stanotte sua figlia è uscita per la prima volta senza di loro. Le due, avevano detto. È rientrata alle tre e un quarto. E adesso è lei che spegne la luce quando sente la porta.\n\nLa prima notte fuori di una figlia la riconosci così: una luce che si spegne appena si apre la porta. Certe cose si tramandano solo a voce. NXTY è fatta per tenerla, per chi verrà.\n\nBuon anno. Una storia immaginata.\n\n🌍 EN\n\nRecorded in 2026. Heard in 2069.\n\nLaura is 46, and tonight, for the first time, her daughter Sara, who is 16, went out without them. Two o'clock, they had said. Sara came home at a quarter past three. Laura records a message for her: she turned off the light when she heard the door.\n\nForty-three years later Sara answers her: tonight her daughter went out for the first time without them. Two o'clock, they had said. She came home at a quarter past three. And now she is the one who turns off the light when she hears the door.\n\nYou know it's your daughter's first night out when a light goes off the moment the door opens. Some things are only passed down by voice. NXTY is made to keep it, for those who will come.\n\nHappy New Year. An imagined story.\n\n#NXTY #NextToYou #PersoneCare #Capodanno #mamma",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "trequarti",
+     "file": "stories/daily/1231_2030_trequarti.jpg",
+     "nota": "amplifica scura con il fotogramma a 12,8 s (le due schede complete), occhiello «Per chi verrà · Speciale di Capodanno» (spaziatura .22em, su una riga) e la domanda della serie «Tu cosa lasceresti a chi non è ancora nato?» con «Rispondi a questa storia», niente adesivi; la storia della serie, come per lo speciale di Natale (batch_1231.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-29 (due giorni di scorta, campagna «Per chi verrà»; testi scritti nel documento il 13/12, rev 97, ricontrollati il 29/12 contro il documento alla rev 113; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; legato al 31/12, gli arretrati non lo spostano)"
   }
  ]
 }
