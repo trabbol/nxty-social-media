@@ -4661,6 +4661,33 @@
     }
    ],
    "preparato": "2026-12-29 (due giorni di scorta, campagna «Per chi verrà»; testi scritti nel documento il 13/12, rev 97, ricontrollati il 29/12 contro il documento alla rev 113; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; legato al 31/12, gli arretrati non lo spostano)"
+  },
+  {
+   "id": 160,
+   "data": "2027-01-01",
+   "giorno": "Venerdì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Per chi verrà",
+   "episodio": 18,
+   "tema": "direttiva 43 - campagna «Per chi verrà» (un primo qualunque, senza i temi di Natale, di Capodanno e dei cartelli: qui il primo giorno con gli occhiali): Marco, 40 anni, registra per la figlia Bea, 7 anni, che oggi ha messo gli occhiali per la prima volta (montatura rossa, lenti tonde) e gli ha detto che ha le lentiggini: nessuno glielo diceva da anni; quarantotto anni dopo Bea, 55 anni, gli risponde che oggi suo figlio ha messo gli occhiali per la prima volta e le ha detto la stessa cosa: la risposta fa eco; testi scritti prima nel documento della campagna (rev 114 del 30/12); riga «Una storia immaginata»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_0101_160.mp4",
+   "durata_s": 15.9,
+   "audio": "originale della serie (audio_0101.py: pad in Re che passa a Sol, i tic del contatore per i 48 anni, diradati a non meno di 14 ms (38 su 48, distanza minima 14,5 ms), eco sulle quattro righe della risposta, arpeggio del cartello; suono nuovo per la serie: lo scatto della custodia degli occhiali sulla seconda riga delle due schede)",
+   "caption": "Registrato nel 2027. Ascoltato nel 2075.\n\nMarco ha 40 anni e oggi sua figlia Bea, 7 anni, ha messo gli occhiali per la prima volta. Montatura rossa, lenti tonde. Lo guarda e gli dice che ha le lentiggini. Nessuno glielo diceva da anni.\n\nQuarantotto anni dopo Bea gli risponde: oggi suo figlio ha messo gli occhiali per la prima volta, e le ha detto che ha le lentiggini.\n\nCerte cose si vedono solo da vicino. E si tramandano a voce. NXTY è fatta per tenerla, per chi verrà.\n\nUna storia immaginata.\n\n🌍 EN\n\nRecorded in 2027. Heard in 2075.\n\nMarco is 40, and today his daughter Bea, who is 7, put on glasses for the first time. Red frames, round lenses. She looks at him and tells him he has freckles. Nobody had told him that in years.\n\nForty-eight years later Bea answers him: today her son put on glasses for the first time, and told her she has freckles.\n\nSome things you only see up close. And they are passed down by voice. NXTY is made to keep it, for those who will come.\n\nAn imagined story.\n\n#NXTY #NextToYou #PersoneCare #papà #lentiggini",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "lentiggini",
+     "file": "stories/daily/0101_2030_lentiggini.jpg",
+     "nota": "amplifica scura con il fotogramma a 12,8 s (le due schede complete), occhiello «Per chi verrà · Episodio 18» e la domanda della serie «Tu cosa lasceresti a chi non è ancora nato?» con «Rispondi a questa storia», niente adesivi; la storia della serie (dopo il 24/12 non ci sono più cartelli dell'Avvento; batch_0101.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-30 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 114; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna, per la regola degli arretrati l'1/1 esce prima il 131 e il 160 va in fondo alla coda di «Per chi verrà», con la sua storia)"
   }
  ]
 }
