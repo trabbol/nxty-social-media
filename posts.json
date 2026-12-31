@@ -4688,6 +4688,40 @@
     }
    ],
    "preparato": "2026-12-30 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 114; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna, per la regola degli arretrati l'1/1 esce prima il 131 e il 160 va in fondo alla coda di «Per chi verrà», con la sua storia)"
+  },
+  {
+   "id": 161,
+   "data": "2027-01-02",
+   "giorno": "Sabato",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "Le domande da fare ai nonni",
+   "episodio": 13,
+   "tema": "direttiva 43 - campagna «Per chi verrà»: chi riceve chiede, chi lascia racconta; altre sei domande (quale poesia sapevi a memoria, qual è il bello della tua età, che suono ti riporta all'infanzia, a chi non hai dato retta, di che cosa non ti stanchi mai, cosa hai capito di me prima degli altri), ognuna con la domanda che viene dopo, tutte senza genere e senza lutto, senza i temi di Natale e di Capodanno; due guardano al presente, come dice il sottotitolo; l'ultima parla di chi la fa: che cosa hanno capito i nonni di chi chiede, prima degli altri, e se ci avevano visto giusto; sottotitolo «Altre sei domande. Non tutte sul passato.»; testi anche nel documento della campagna, rev 115, controllati prima con tmp/controllo_domande_161.py",
+   "slide": [
+    "posts/daily/caro_0102_161_s1.jpg",
+    "posts/daily/caro_0102_161_s2.jpg",
+    "posts/daily/caro_0102_161_s3.jpg",
+    "posts/daily/caro_0102_161_s4.jpg",
+    "posts/daily/caro_0102_161_s5.jpg",
+    "posts/daily/caro_0102_161_s6.jpg",
+    "posts/daily/caro_0102_161_s7.jpg",
+    "posts/daily/caro_0102_161_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina su crema con occhiello EPISODIO 13 e la fila dei sei numeri, 6 domande su crema con il numero e «E poi:», chiusura su fondo scuro con logo)",
+   "modello": "tools/caro_0102.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Sei domande nuove da fare ai nonni. E non tutte parlano del passato.\n\nQuale poesia sapevano a memoria, e se te la recitano. Qual è il bello della loro età, e qual è il brutto. Che suono li riporta all'infanzia, e dove lo sentivano. A chi non hanno dato retta, e se hanno fatto bene. Di che cosa non si stancano mai, e chi glielo ha fatto scoprire. E l'ultima, su di te: «Cosa hai capito di me, prima degli altri?». Poi: ci avevi visto giusto?\n\nScegline una per la prossima volta che li vedi, con il telefono sul tavolo, se sono d'accordo. Se partono con la poesia, non interromperli fino all'ultimo verso. E tieni la loro voce per chi verrà. NXTY parte da lì.\n\n🌍 EN\n\nSix new questions to ask your grandparents. And not all of them are about the past.\n\nWhich poem they knew by heart, and whether they'll recite it for you. What's good about their age, and what's not. Which sound takes them back to childhood, and where they used to hear it. Whose advice they ignored, and whether it turned out well. What they never get tired of, and who got them into it. And the last one, about you: \"What did you figure out about me before anyone else?\". Then: were you right?\n\nPick one for the next time you see them, with your phone on the table, if they're happy with it. If they launch into the poem, don't interrupt until the last line. And keep their voice for those who will come. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonni #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "poesia",
+     "file": "stories/daily/0102_2030_poesia.jpg",
+     "nota": "storia della serie (dopo il 24/12 niente cartelli): amplifica scura con la copertina del carosello incorniciata in 4:5, la domanda della serie scritta nel documento della campagna, «Altre sei domande per i nonni. Quale fai per prima?», e «Rispondi a questa storia con il numero», niente adesivi (batch_0102.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2026-12-31 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 115; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 2/1 esce prima il 129 e questo va in fondo alla coda delle domande (2/2, calcolato il 31/12 con tmp/arretrati_1231.py))"
   }
  ]
 }
