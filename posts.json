@@ -4722,6 +4722,40 @@
     }
    ],
    "preparato": "2026-12-31 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 115; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 2/1 esce prima il 129 e questo va in fondo alla coda delle domande (2/2, calcolato il 31/12 con tmp/arretrati_1231.py))"
+  },
+  {
+   "id": 162,
+   "data": "2027-01-03",
+   "giorno": "Domenica",
+   "ora": "17:30",
+   "tipo": "carosello",
+   "serie": "L'eredità che non si divide",
+   "episodio": 9,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: sei cose che i figli prendono intere dalla madre, al presente e con i genitori vivi, niente notaio (ep. 9, sottotitolo «Altre sei. Passate a tutti, zitte zitte.»; testi scritti prima nel documento della campagna, rev 116, e controllati con tmp/controllo_cose_162.py: le canzoni cantate con parole sue, i conti fatti a mente al centesimo, le chiavi di chissà quale porta, l'ultimo pezzo sempre a un altro, la mano sul cuore quando si spaventa, i messaggi pieni di faccine; niente temi di Natale, di Capodanno né dei cartelli; la didascalia chiude sulla sua voce che canta le parole sbagliate)",
+   "slide": [
+    "posts/daily/caro_0103_162_s1.jpg",
+    "posts/daily/caro_0103_162_s2.jpg",
+    "posts/daily/caro_0103_162_s3.jpg",
+    "posts/daily/caro_0103_162_s4.jpg",
+    "posts/daily/caro_0103_162_s5.jpg",
+    "posts/daily/caro_0103_162_s6.jpg",
+    "posts/daily/caro_0103_162_s7.jpg",
+    "posts/daily/caro_0103_162_s8.jpg"
+   ],
+   "formato": "8 slide 1080x1350 (copertina scura con occhiello EPISODIO 9 e la riga della quota, 6 cose su crema con «QUOTA ··· a ciascuno dei figli, per intero.», chiusura notte con logo)",
+   "modello": "tools/caro_0103.py",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "caption": "Passate a tutti, zitte zitte.\n\nUno di voi canta le canzoni con parole sue, e nessuno lo corregge più. Un altro fa i conti a mente, al centesimo, prima che arrivi lo scontrino. C'è chi tiene chiavi di chissà quale porta e chi lascia sempre l'ultimo pezzo a un altro. Quando qualcuno si spaventa, la mano va sul cuore. E nei messaggi di famiglia piovono faccine.\n\nLe avete prese da lei, intere. Non c'è niente da dividere. La sua voce, quella che canta le parole sbagliate con tutta la convinzione del mondo, tenetela da parte per chi verrà. NXTY è fatta per questo.\n\n🌍 EN\n\nPassed on to everyone, without a word.\n\nOne of you sings songs with lyrics of their own, and nobody corrects them anymore. Another does the sums in their head, to the cent, before the receipt arrives. Someone keeps keys to who knows which door, someone always leaves the last piece for somebody else. When anyone gets a fright, a hand goes to the heart. And the family chat is raining emojis.\n\nYou took them from her, whole. There's nothing to split. Her voice, the one that sings the wrong words with total conviction, is worth keeping for those who will come. That's what NXTY is for.\n\n#NXTY #NextToYou #PersoneCare #fratelli #famiglia",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "faccine",
+     "file": "stories/daily/0103_2030_faccine.jpg",
+     "nota": "amplifica scura con la copertina del carosello, «Quale di queste ti ritrovi addosso?» e «Rispondi a questa storia», niente adesivi; la storia della serie, come per l'ep. 8 (batch_0103.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2027-01-01 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 116; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 3/1 esce il 134 e questo slitta al 31/1 (calcolato l'1/1 con tmp/arretrati_0101.py))"
   }
  ]
 }
