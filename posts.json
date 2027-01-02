@@ -4756,6 +4756,33 @@
     }
    ],
    "preparato": "2027-01-01 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 116; PC collegato alla regia; token Meta non rinnovato: il carosello si prepara lo stesso; con la regola degli arretrati, se il token torna, il 3/1 esce il 134 e questo slitta al 31/1 (calcolato l'1/1 con tmp/arretrati_0101.py))"
+  },
+  {
+   "id": 163,
+   "data": "2027-01-04",
+   "giorno": "Lunedì",
+   "ora": "17:30",
+   "tipo": "reel",
+   "trial_reel": false,
+   "share_to_feed": true,
+   "serie": "Il vocale della nonna",
+   "episodio": 29,
+   "tema": "direttive 32 e 43 - campagna «Per chi verrà»: la nonna ti manda un vocale: ti ha messo la lavanda nei cassetti, quella del suo balcone, seccata a testa in giù; si sentono il cassetto che si apre e il sacchetto stretto fra le dita; due sacchetti per cassetto, uno in fondo e uno sopra; quando non profuma più si schiaccia e si sveglia; e a giugno la tagliate insieme, tu tieni il cesto: ti passa la lavanda nei cassetti e il modo di svegliarla; chiusura «profumi di casa»",
+   "hashtag_set": "CORE + 2 tematici (max 5)",
+   "video": "posts/daily/reel_0104_163.mp4",
+   "durata_s": 11.8,
+   "audio": "originale (audio_0104.py): tema della serie + la lavanda nel cassetto (il cassetto di legno che si apre, la mano che prende il sacchetto, due strette con la lavanda secca che scricchiola, il sacchetto posato in fondo, il secondo preso, stretto due volte e posato sopra, la maglia lisciata, il cassetto spinto e chiuso, la maniglia che ricade), pad abbassato",
+   "caption": "Anche tua nonna mette la lavanda nei cassetti?\n\nLa nonna ti manda un vocale: ti ha messo la lavanda nei cassetti, quella del suo balcone, seccata a testa in giù. Poi più di dieci minuti di cassetti che si aprono e di sacchetti stretti fra le dita. «Due sacchetti per cassetto. Uno in fondo, uno sopra. Quando non profuma più, schiaccialo. Si sveglia. A giugno la tagliamo insieme. Tu tieni il cesto.»\n\nTrenta minuti e ventidue secondi per dire «profumi di casa».\n\nQuel sacchetto, quando non profuma più, lo schiaccerai anche tu. La sua voce che ti dice come si fa ce l'ha solo lei. Tienila. NXTY parte da lì.\n\n🌍 EN\n\nDoes your grandma put lavender in your drawers?\n\nGrandma sends you a voice note: she's put lavender in your drawers, the one from her balcony, dried upside down. Then more than ten minutes of drawers opening and little bags squeezed between her fingers. \"Two bags per drawer. One at the bottom, one on top. When it stops smelling, squeeze it. It wakes up. In June we'll cut it together. You hold the basket.\"\n\nThirty minutes and twenty-two seconds to say \"you smell like home\".\n\nOne day you'll squeeze that little bag too, when it stops smelling. Her voice telling you how, only she has. Keep it. That's where NXTY starts.\n\n#NXTY #NextToYou #PersoneCare #nonna #lavanda",
+   "pubblica_auto": true,
+   "storie": [
+    {
+     "ora": "20:30",
+     "nome": "lavanda",
+     "file": "stories/daily/0104_2030_lavanda.jpg",
+     "nota": "storia della serie (dopo il 24/12 niente cartelli): amplifica scura con il fotogramma a 8,6 s (trascrizione completa), la domanda nuova «E tu, di cosa sanno i tuoi cassetti?» (su due righe; scritta anche nel documento della campagna, rev 117) e «Rispondi a questa storia», niente adesivi (batch_0104.py, riscritto e controllato prima del lancio); ora solare: riserva alle 19:30Z"
+    }
+   ],
+   "preparato": "2027-01-02 (due giorni di scorta, campagna «Per chi verrà»; testi scritti prima nel documento, rev 117; PC collegato alla regia; token Meta non rinnovato: il reel si prepara lo stesso; se il token torna prima del 4/1, per la regola degli arretrati il 4/1 esce prima il 128 e il 163 va in fondo alla coda della nonna (mercoledì 10/2, calcolato il 2/1 con tmp/arretrati_0102.py))"
   }
  ]
 }
